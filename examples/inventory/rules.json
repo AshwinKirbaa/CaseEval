@@ -1,0 +1,4 @@
+[
+  {"id":"fulfilled-count","requirement_id":"R1","file":"orders.csv","operation":"count","filters":{"status":"fulfilled"}},
+  {"id":"quantity-by-category","requirement_id":"R2","file":"orders.csv","operation":"sum","column":"quantity","group_by":["category"],"filters":{"status":"fulfilled"}}
+]

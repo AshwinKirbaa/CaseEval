@@ -1,0 +1,755 @@
+{
+  "signed_observed_contribution": {
+    "strategy_id": "signed_observed_contribution",
+    "version": "3.1",
+    "count": 6,
+    "generation_module": "generator/strategies/direct_strategy.py",
+    "entry_point": "compile_direct",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "parse effective signed per-ad contribution, compute historical gross/net and equal-block estimate",
+    "preconditions": "unambiguous one-delivery placements and settled metrics; supported approval terms; signed pricing for contribution",
+    "independent_verifier": "verification/direct_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "planning_attribution": {
+    "strategy_id": "planning_attribution",
+    "version": "3.1",
+    "count": 28,
+    "generation_module": "generator/strategies/direct_strategy.py",
+    "entry_point": "compile_direct",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "compare served delivery qualifying counts against planning credit; rank actual delivery efficiency",
+    "preconditions": "unambiguous one-delivery placements and settled metrics; supported approval terms; signed pricing for contribution",
+    "independent_verifier": "verification/direct_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "direct_budget": {
+    "strategy_id": "direct_budget",
+    "version": "3.1",
+    "count": 30,
+    "generation_module": "generator/strategies/direct_strategy.py",
+    "entry_point": "compile_direct",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "rank settled outcomes per dollar and fill only eligible caps",
+    "preconditions": "unambiguous one-delivery placements and settled metrics; supported approval terms; signed pricing for contribution",
+    "independent_verifier": "verification/direct_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "isolated_opening_comparison": {
+    "strategy_id": "isolated_opening_comparison",
+    "version": "3.1",
+    "count": 30,
+    "generation_module": "generator/strategies/compile_reference.py",
+    "entry_point": "compile_opening",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Match actual control copy as treatment suffix; compare CTA and media. Compute both randomized arms and distinguish isolated opening changes from joint opening and CTA changes. Propose an opening-only retest with CTA fixed in the eligible scope.",
+    "preconditions": "one two-arm randomized comparison; same creative asset, original body and recorded controls; one eligible uncapped-by-ad scope",
+    "independent_verifier": "verification/verify_reference.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "minimum_confirmed_rollout": {
+    "strategy_id": "minimum_confirmed_rollout",
+    "version": "3.1",
+    "count": 40,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Enforce confirmed outcome minimum, then rank settled eligible placements and enforce scope/capacity/budget.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "reference_comparability": {
+    "strategy_id": "reference_comparability",
+    "version": "3.1",
+    "count": 38,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Resolve named reference extract at cutoff; if matching qualifying event absent report exact reference metric/window separately and block financial benchmark.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "scope_breakdown": {
+    "strategy_id": "scope_breakdown",
+    "version": "3.1",
+    "count": 44,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Use per-scope qualifying counts and guardrails, exclude noneligible scopes, sort admissible placements and explain scoped breakdowns.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "signed_test_timeline": {
+    "strategy_id": "signed_test_timeline",
+    "version": "3.1",
+    "count": 4,
+    "generation_module": "generator/strategies/constraints_v3.py",
+    "entry_point": "quote",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "quote-media.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/verify_constraints_v3.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "overlap_crop_trial": {
+    "strategy_id": "overlap_crop_trial",
+    "version": "3.1",
+    "count": 1,
+    "generation_module": "generator/strategies/overlap_crop.py",
+    "entry_point": "compile_overlap",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "crop-receipt.json"
+    ],
+    "algorithm": "Source-bound crop, comparison and evidence-constrained selection.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/overlap_crop_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "whole_outcome_block": {
+    "strategy_id": "whole_outcome_block",
+    "version": "3.1",
+    "count": 10,
+    "generation_module": "generator/strategies/compile_reference.py",
+    "entry_point": "compile_reservation",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Read current signed indivisible quote. Project floor(price * outcomes / spend). Select the eligible whole block maximizing projected qualifying count.",
+    "preconditions": "no partial blocks; exact quote for alternatives; settled guardrail",
+    "independent_verifier": "verification/verify_reference.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "settled_zero_trigger": {
+    "strategy_id": "settled_zero_trigger",
+    "version": "3.1",
+    "count": 20,
+    "generation_module": "generator/strategies/constraints_v3.py",
+    "entry_point": "zero_trigger",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/verify_constraints_v3.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "assigned_arm_reconciliation": {
+    "strategy_id": "assigned_arm_reconciliation",
+    "version": "3.1",
+    "count": 10,
+    "generation_module": "generator/strategies/pooled_v3.py",
+    "entry_point": "compile_pooled",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/pooled_v3_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "finance_reservation": {
+    "strategy_id": "finance_reservation",
+    "version": "3.1",
+    "count": 10,
+    "generation_module": "generator/strategies/compile_reference.py",
+    "entry_point": "compile_reservation",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Read signed current full-block price, per-order contribution and request incentive. Project floor(price * outcomes / spend). Compute projected count * (contribution - incentive) - price; choose greatest positive net among eligible guardrail-passing options.",
+    "preconditions": "full-budget alternatives; unambiguous current finance quote for each eligible candidate",
+    "independent_verifier": "verification/verify_reference.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "request_visual_approval": {
+    "strategy_id": "request_visual_approval",
+    "version": "3.1",
+    "count": 19,
+    "generation_module": "generator/strategies/request_approval.py",
+    "entry_point": "compile_request_approval",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "request-approval-receipts.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/request_approval_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "capacity_rollout": {
+    "strategy_id": "capacity_rollout",
+    "version": "3.1",
+    "count": 34,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Apply cutoff-visible effective approval, floor capacity * observed cost to cents, enforce scope and global caps.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "funnel_reconciliation": {
+    "strategy_id": "funnel_reconciliation",
+    "version": "3.1",
+    "count": 12,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Separate upstream funnel events from qualifying settled outcome and explain counts; rank using final outcome and guardrail.",
+    "preconditions": "events are bound to the same delivery; any derived funnel ratio requires matching cohort",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "peer_engagement": {
+    "strategy_id": "peer_engagement",
+    "version": "3.1",
+    "count": 17,
+    "generation_module": "generator/strategies/peer_strategy.py",
+    "entry_point": "compile_peer",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "peer-visual-receipts.json"
+    ],
+    "algorithm": "CTR=outbound clicks/impressions; compare event definition and window/delivery dimensions; rank campaign-only settled outcomes and guardrail; propose controlled creative with verified cue",
+    "preconditions": "exact peer family, named brand matches catalog, 2 eligible client placements, one client outbound snapshot and one peer engagement report, hash-matching inspected visual",
+    "independent_verifier": "verification/peer_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "provider_signed_clearance": {
+    "strategy_id": "provider_signed_clearance",
+    "version": "3.1",
+    "count": 20,
+    "generation_module": "generator/strategies/visual_v3.py",
+    "entry_point": "compile_visual",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "provider-visual-observations.json"
+    ],
+    "algorithm": "Source-bound crop, comparison and evidence-constrained selection.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/visual_v3_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "visual_no_clearance": {
+    "strategy_id": "visual_no_clearance",
+    "version": "3.1",
+    "count": 1,
+    "generation_module": "generator/strategies/visual_no_clearance.py",
+    "entry_point": "compile_none",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "visual-v3-receipts.json"
+    ],
+    "algorithm": "Source-bound crop, comparison and evidence-constrained selection.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/visual_no_clearance_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "unresolved_audit_population": {
+    "strategy_id": "unresolved_audit_population",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Report exact aggregate numerator/denominator and defer booking when source does not substantiate requested session-level inclusion.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": null,
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "pending_creative_test": {
+    "strategy_id": "pending_creative_test",
+    "version": "3.1",
+    "count": 34,
+    "generation_module": "generator/strategies/pending_strategy.py",
+    "entry_point": "compile_pending",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "rank qualifying cost per outcome and fill remaining per-scope, per-ad, shared and global cap; choose requested second variant if specified; propose distinct arms, one changed element, fixed controls, settled decision rule",
+    "preconditions": "exact draft question/approval phrase, supported isolated hypothesis, clear current caps and settled qualifying evidence",
+    "independent_verifier": "verification/pending_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "flight_comparison": {
+    "strategy_id": "flight_comparison",
+    "version": "3.1",
+    "count": 18,
+    "generation_module": "generator/strategies/flight_strategy.py",
+    "entry_point": "compile_flight",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "calculate objective per arm, absolute and relative change; check guardrail, settle date vs deadline; rank eligible passing arms",
+    "preconditions": "one comparison, one delivery per arm, same body and asset with known opening/CTA delta, same eligible scope and explicit cap",
+    "independent_verifier": "verification/flight_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "quoted_test_balance": {
+    "strategy_id": "quoted_test_balance",
+    "version": "3.1",
+    "count": 14,
+    "generation_module": "generator/strategies/constraints_v3.py",
+    "entry_point": "quote",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "quote-media.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/verify_constraints_v3.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "signed_visual_clearance": {
+    "strategy_id": "signed_visual_clearance",
+    "version": "3.1",
+    "count": 4,
+    "generation_module": "generator/strategies/visual_strategy.py",
+    "entry_point": "compile_visual",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "signed-visual-receipts.json"
+    ],
+    "algorithm": "filter on signed visual cue and settled guardrail, allocate capped approved alternative, report actual comparative package if requested, retain cue in next test",
+    "preconditions": "every candidate visual resolved; one approved render; verified actual source; matching limit and asset hash",
+    "independent_verifier": "verification/visual_strategy_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "signed_multimodal_clearance": {
+    "strategy_id": "signed_multimodal_clearance",
+    "version": "3.1",
+    "count": 17,
+    "generation_module": "generator/strategies/visual_v3.py",
+    "entry_point": "compile_visual",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "visual-v3-receipts.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/visual_v3_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "planning_objective": {
+    "strategy_id": "planning_objective",
+    "version": "3.1",
+    "count": 6,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Compare actual per-delivery contribution or count efficiency; preserve scope and signed caps instead of aggregated deck.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "direct_objective": {
+    "strategy_id": "direct_objective",
+    "version": "3.1",
+    "count": 6,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Rank historical qualifying CPA or contribution per dollar according to current request, capped by eligible placement.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "signed_reconciliation": {
+    "strategy_id": "signed_reconciliation",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/routine_strategy.py",
+    "entry_point": "family + Engine.fallback",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Use latest signed seven-day reconciliation at cutoff, ignoring newer operational counts for qualification.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/routine_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "audit_rate": {
+    "strategy_id": "audit_rate",
+    "version": "3.1",
+    "count": 8,
+    "generation_module": "generator/strategies/compile_reference.py",
+    "entry_point": "compile_audit",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Select latest audit snapshot independently of settlement. Compute 100*numerator/denominator; compare request threshold without rounding. A null numerator is pending. If the request requires zero live-mode misroutes, check the separate latest routing report independently.",
+    "preconditions": "request states audited threshold and exactly one applicable audit metric",
+    "independent_verifier": "verification/verify_reference.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "peer_reference_reconciliation": {
+    "strategy_id": "peer_reference_reconciliation",
+    "version": "3.1",
+    "count": 3,
+    "generation_module": "generator/strategies/peer_mismatch_v3.py",
+    "entry_point": "compile_peer",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "peer-v3-ideas.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/peer_mismatch_v3_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "fixed_option_portfolio": {
+    "strategy_id": "fixed_option_portfolio",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/constraints_v3.py",
+    "entry_point": "fixed_options",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/verify_constraints_v3.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "signed_slot_portfolio": {
+    "strategy_id": "signed_slot_portfolio",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/slot_portfolio.py",
+    "entry_point": "compile_slots",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Source-bound crop, comparison and evidence-constrained selection.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/slot_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "crop_trial": {
+    "strategy_id": "crop_trial",
+    "version": "3.1",
+    "count": 1,
+    "generation_module": "generator/strategies/crop_trial.py",
+    "entry_point": "compile_crop_trial",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "crop-receipt.json"
+    ],
+    "algorithm": "sum disjoint spend/count/numerator/denominator by arm; compare observed CPA and guardrail; book winning cleared arm under exact crop",
+    "preconditions": "documented mutually exclusive subjects and distinct event keys; same campaign image/CTA and exact signed top 76% crop",
+    "independent_verifier": "verification/crop_trial_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "explicit_location_conflict": {
+    "strategy_id": "explicit_location_conflict",
+    "version": "3.1",
+    "count": 1,
+    "generation_module": "generator/strategies/location_conflict_v3.py",
+    "entry_point": "compile_no_approval",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "crop-receipt.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/location_conflict_v3_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "conditional_language_crop": {
+    "strategy_id": "conditional_language_crop",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/location_conflict_v3.py",
+    "entry_point": "compile_language_crop",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records",
+      "crop-receipt.json"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/location_conflict_v3_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "translation_trial": {
+    "strategy_id": "translation_trial",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/translation_trial.py",
+    "entry_point": "compile_translation",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "Source-bound crop, comparison and evidence-constrained selection.",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/translation_checks.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  },
+  "bounded_pending_audit": {
+    "strategy_id": "bounded_pending_audit",
+    "version": "3.1",
+    "count": 2,
+    "generation_module": "generator/strategies/constraints_v3.py",
+    "entry_point": "bounded",
+    "applicability": "Engine.candidates dispatches from explicit request patterns, source shape, cutoff, exact scope and compiler preconditions; routine family uses explicit question intent.",
+    "schema": "marketing_requests; source tables joined by case scope, ad, delivery, reports, limit, assignments; optional hash-bound media observations",
+    "required_evidence": [
+      "source dataset",
+      "cutoff-visible qualifying and guardrail records"
+    ],
+    "algorithm": "independent SQL/Decimal and family semantic contract",
+    "preconditions": "Explicit requirement and compiler-validated evidence. Missing evidence defers to source-only draft.",
+    "independent_verifier": "verification/verify_constraints_v3.py",
+    "output_contract": "official CSV schema; provenance; independent eligibility/metric checks; rationale and requested comparisons",
+    "boundary_conditions": "zero and missing counts, pending snapshot, cutoff dates, cap, rejected options, ambiguity; fail closed if semantic approval unsupported",
+    "negative_controls": "mutated budget; source counterfactuals where applicable; stale media evidence; changed ID and input ordering",
+    "known_limitations": "Whole-case certification requires independent verification and semantic obligations; media observation coverage is finite."
+  }
+}

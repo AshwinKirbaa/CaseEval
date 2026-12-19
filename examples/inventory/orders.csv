@@ -1,0 +1,5 @@
+order_id,category,quantity,status
+o-1,hardware,5,fulfilled
+o-2,hardware,3,fulfilled
+o-3,software,2,fulfilled
+o-4,software,7,cancelled

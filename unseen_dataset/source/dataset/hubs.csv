@@ -1,0 +1,6 @@
+hub_id,region,parcel_capacity
+H1,north,40
+H2,south,45
+H3,east,35
+H4,west,10
+H5,central,12

@@ -1,0 +1,80 @@
+[
+  {
+    "asset": "media/apple/android-trade-in-1059952120380116.jpg",
+    "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "rule_fragment": "dark device hero",
+    "observation": "Dark black device shown front and back on white background, camera cluster visible.",
+    "approved_visual": true,
+    "provenance": "assistant inspected the actual source still"
+  },
+  {
+    "asset": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "rule_fragment": "dark device hero",
+    "observation": "Silver front-and-back device render.",
+    "approved_visual": false,
+    "provenance": "assistant inspected the actual source still"
+  },
+  {
+    "asset": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "rule_fragment": "single served cocoa",
+    "observation": "One cocoa-topped Da Hong Pao Milk Tea with Cap, labeled Da Hong Pao, with ingredient inset.",
+    "approved_visual": true,
+    "provenance": "assistant inspected the actual source still"
+  },
+  {
+    "asset": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "rule_fragment": "single served cocoa",
+    "observation": "Two green Matcha Latte drinks are depicted and labeled matcha.",
+    "approved_visual": false,
+    "provenance": "assistant inspected the actual source still"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "rule_fragment": "exactly one image",
+    "observation": "A hand holds a single dark-red phone case, visible camera cutout.",
+    "approved_visual": true,
+    "provenance": "assistant inspected the actual source still"
+  },
+  {
+    "asset": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "rule_fragment": "side-on view",
+    "start_ms": 31700,
+    "end_ms": 35800,
+    "timestamp_ms": 33500,
+    "observation": "33.5s and 34.5s show side profile with the blue clip clearly positioned on the moving wearer's ear; she changes position and arm posture outdoors.",
+    "approved_visual": true,
+    "frames": [
+      {
+        "path": "media-evidence/jbl-33500.jpg",
+        "sha256": "d9fc488dad03e1458d96acd1f1c2c1e1949db718eac8b1c72b5e529f2564a475"
+      },
+      {
+        "path": "media-evidence/jbl-34500.jpg",
+        "sha256": "f940c9ed4c603ac3f5d22f5abf0aa4d3381aa442818eda6efe11b31225d95346"
+      }
+    ],
+    "provenance": "assistant inspected three source frames"
+  },
+  {
+    "asset": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "rule_fragment": "side-on view",
+    "start_ms": 400,
+    "end_ms": 4400,
+    "timestamp_ms": 2400,
+    "observation": "At 2.4s a runner looks partly toward the camera under a training text overlay; the ear clip position is less clear than a dedicated side profile.",
+    "approved_visual": false,
+    "frames": [
+      {
+        "path": "media-evidence/case_192-delivery_2072-2400.jpg",
+        "sha256": "8d36d04c5d49792eb378b1c56c5bfbad3de9df526a5a9961e4a373eda7f2300f"
+      }
+    ],
+    "provenance": "assistant inspected actual source frame; no positive clearance for this competing window"
+  }
+]

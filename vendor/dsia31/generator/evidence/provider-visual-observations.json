@@ -1,0 +1,1771 @@
+[
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ],
+    "asset_hashes": {
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+    },
+    "approved": true,
+    "observation": "At 400 ms, the runner faces the camera outdoors with the caption: “Signed up for a 5K with my runner sister... accidentally joined training camp.”",
+    "window": [
+      400,
+      4400
+    ],
+    "frames": [],
+    "copy_contains": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "cta": "Shop now",
+    "provider_observation": {
+      "review_scope": [
+        400,
+        4400
+      ],
+      "timestamp_ms": 400.0,
+      "source_id": "delivery_1978:visual:1:400:4400:ad-limit_819",
+      "delivery_id": "delivery_1978",
+      "limit_id": "ad-limit_819"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ],
+    "asset_hashes": {
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+    },
+    "approved": false,
+    "observation": "The frames show two women outdoors and a side-profile view of an earbud. Neither shows forward-facing running footage with a training caption.",
+    "window": [
+      31700,
+      35800
+    ],
+    "frames": [],
+    "copy_contains": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "cta": "Shop now",
+    "provider_observation": {
+      "review_scope": [
+        31700,
+        35800
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1979:visual:1:31700:35800:ad-limit_820",
+      "delivery_id": "delivery_1979",
+      "limit_id": "ad-limit_820"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+    },
+    "approved": false,
+    "observation": "The artwork mentions spend by team, project, or key, but shows only model-level spend. No Learn More action is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1989:visual:1:0:0:ad-limit_638",
+      "delivery_id": "delivery_1989",
+      "limit_id": "ad-limit_638"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+    },
+    "approved": false,
+    "observation": "The artwork shows provider-level spend and API keys and People tabs, but no team, project, or key-level ownership breakdown. No Learn More action is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+    "cta": "Request a demo",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1990:visual:1:0:0:ad-limit_641",
+      "delivery_id": "delivery_1990",
+      "limit_id": "ad-limit_641"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    ],
+    "asset_hashes": {
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643"
+    },
+    "approved": true,
+    "observation": "The still shows a white shoe with a light upper and a contrasting dark-outlined Swoosh.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "See available sizes for the Nike Air Monarch IV before ordering.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_1992:visual:1:0:0:ad-limit_927",
+      "delivery_id": "delivery_1992",
+      "limit_id": "ad-limit_927"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ],
+    "asset_hashes": {
+      "media/nike/air-monarch-work-3422506447952881.jpg": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b"
+    },
+    "approved": false,
+    "observation": "The visible shoe has a black upper and black Swoosh, not a light upper with a contrasting Swoosh.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "See available sizes for the Nike Air Monarch IV before ordering.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1993:visual:1:0:0:ad-limit_928",
+      "delivery_id": "delivery_1993",
+      "limit_id": "ad-limit_928"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+    ],
+    "asset_hashes": {
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299"
+    },
+    "approved": true,
+    "observation": "A train rider is visibly holding a HERSHEY’S bar in its wrapper.",
+    "window": [
+      0,
+      3100
+    ],
+    "frames": [],
+    "copy_contains": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        3100
+      ],
+      "timestamp_ms": 0.0,
+      "source_id": "delivery_1995:visual:1:0:3100:ad-limit_867",
+      "delivery_id": "delivery_1995",
+      "limit_id": "ad-limit_867"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+    ],
+    "asset_hashes": {
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f"
+    },
+    "approved": false,
+    "observation": "A hand holds a bar in front of a train, but the person is not visibly established as a train rider.",
+    "window": [
+      0,
+      3100
+    ],
+    "frames": [],
+    "copy_contains": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        3100
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1996:visual:1:0:3100:ad-limit_868",
+      "delivery_id": "delivery_1996",
+      "limit_id": "ad-limit_868"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/apple/android-trade-in-1059952120380116.jpg"
+    ],
+    "asset_hashes": {
+      "media/apple/android-trade-in-1059952120380116.jpg": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705"
+    },
+    "approved": true,
+    "observation": "The hero shows a dark device from the front and back, not a silver device.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your current phone model and condition for an eligible trade-in estimate.",
+    "cta": "Check trade-in value",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_1998:visual:1:0:0:ad-limit_903",
+      "delivery_id": "delivery_1998",
+      "limit_id": "ad-limit_903"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+    ],
+    "asset_hashes": {
+      "media/apple/iphone-trade-in-1446205074020714.jpg": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291"
+    },
+    "approved": true,
+    "observation": "A silver device is shown in a front-and-back render, not the cleared dark-device hero.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your current phone model and condition for an eligible trade-in estimate.",
+    "cta": "Check trade-in value",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_1999:visual:1:0:0:ad-limit_904",
+      "delivery_id": "delivery_1999",
+      "limit_id": "ad-limit_904"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+    "assets": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+    ],
+    "asset_hashes": {
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578"
+    },
+    "approved": true,
+    "observation": "A single cocoa-topped cup is labeled Da Hong Pao milk tea with cap, alongside an ingredient inset. No second drink or matcha hero is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2005:visual:1:0:0:ad-limit_650",
+      "delivery_id": "delivery_2005",
+      "limit_id": "ad-limit_650"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+    "assets": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+    ],
+    "asset_hashes": {
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac"
+    },
+    "approved": true,
+    "observation": "Outside the placement: the frame shows two served matcha drinks, not a single Da Hong Pao with Cap.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2006:visual:1:0:0:ad-limit_653",
+      "delivery_id": "delivery_2006",
+      "limit_id": "ad-limit_653"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+    ],
+    "asset_hashes": {
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+    },
+    "approved": true,
+    "observation": "The group chat shows shift-coverage and scheduling messages before the shared-shift creation prompt appears at 2600 ms.",
+    "window": [
+      0,
+      5200
+    ],
+    "frames": [],
+    "copy_contains": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        5200
+      ],
+      "timestamp_ms": 0.0,
+      "source_id": "delivery_2015:visual:1:0:5200:ad-limit_807",
+      "delivery_id": "delivery_2015",
+      "limit_id": "ad-limit_807"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+    ],
+    "asset_hashes": {
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+    },
+    "approved": false,
+    "observation": "The frames show a shift-scheduling interface, but no original group-chat problem or build workflow is visible.",
+    "window": [
+      6300,
+      11500
+    ],
+    "frames": [],
+    "copy_contains": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        6300,
+        11500
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2016:visual:1:6300:11500:ad-limit_808",
+      "delivery_id": "delivery_2016",
+      "limit_id": "ad-limit_808"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+    "assets": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+    ],
+    "asset_hashes": {
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953"
+    },
+    "approved": true,
+    "observation": "A real hand holds a dark-red phone case with the camera cutout visible. The frame is a single image, not a cover showing multiple colorways.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2066:visual:1:0:0:ad-limit_662",
+      "delivery_id": "delivery_2066",
+      "limit_id": "ad-limit_662"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ],
+    "asset_hashes": {
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+    },
+    "approved": true,
+    "observation": "A side-angled view shows the blue clip on her ear as she moves outdoors.",
+    "window": [
+      400,
+      4400
+    ],
+    "frames": [],
+    "copy_contains": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "cta": "Shop now",
+    "provider_observation": {
+      "review_scope": [
+        400,
+        4400
+      ],
+      "timestamp_ms": 2400.0,
+      "source_id": "delivery_2072:visual:1:400:4400:ad-limit_825",
+      "delivery_id": "delivery_2072",
+      "limit_id": "ad-limit_825"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ],
+    "asset_hashes": {
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+    },
+    "approved": true,
+    "observation": "A side-on view shows the blue clip positioned around the wearer's ear as she moves outdoors.",
+    "window": [
+      31700,
+      35800
+    ],
+    "frames": [],
+    "copy_contains": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "cta": "Shop now",
+    "provider_observation": {
+      "review_scope": [
+        31700,
+        35800
+      ],
+      "timestamp_ms": 33766.667,
+      "source_id": "delivery_2073:visual:1:31700:35800:ad-limit_826",
+      "delivery_id": "delivery_2073",
+      "limit_id": "ad-limit_826"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "asset_hashes": {
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "approved": true,
+    "observation": "“SAMSUNG presents” is visible over the opening shot of a cast member.",
+    "window": [
+      0,
+      5200
+    ],
+    "frames": [],
+    "copy_contains": "Explore what you can do on the Galaxy Z Fold8.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        5200
+      ],
+      "timestamp_ms": 0.0,
+      "source_id": "delivery_2083:visual:1:0:5200:ad-limit_783",
+      "delivery_id": "delivery_2083",
+      "limit_id": "ad-limit_783"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "asset_hashes": {
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "approved": false,
+    "observation": "The supplied frames do not show a “Samsung presents” introduction.",
+    "window": [
+      7800,
+      12000
+    ],
+    "frames": [],
+    "copy_contains": "Explore what you can do on the Galaxy Z Fold8.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        7800,
+        12000
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2084:visual:1:7800:12000:ad-limit_784",
+      "delivery_id": "delivery_2084",
+      "limit_id": "ad-limit_784"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+    ],
+    "asset_hashes": {
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+    },
+    "approved": false,
+    "observation": "The frames show a group chat and a partially entered schedule prompt, but no populated weekly shift schedule.",
+    "window": [
+      0,
+      5200
+    ],
+    "frames": [],
+    "copy_contains": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        5200
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2090:visual:1:0:5200:ad-limit_813",
+      "delivery_id": "delivery_2090",
+      "limit_id": "ad-limit_813"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+    ],
+    "asset_hashes": {
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+    },
+    "approved": true,
+    "observation": "A populated weekly shift schedule is visible, with crew members and assigned shifts across multiple days.",
+    "window": [
+      6300,
+      11500
+    ],
+    "frames": [],
+    "copy_contains": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        6300,
+        11500
+      ],
+      "timestamp_ms": 6300.0,
+      "source_id": "delivery_2091:visual:1:6300:11500:ad-limit_814",
+      "delivery_id": "delivery_2091",
+      "limit_id": "ad-limit_814"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ],
+    "asset_hashes": {
+      "media/postman/api-platform-guide-908447204974668.jpg": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc"
+    },
+    "approved": true,
+    "observation": "The visible cover is the general edition, titled “API Platform Engineering: From API Sprawl to Governed by Default,” with no “for Financial Services” label.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Download the assigned Postman guide to managing API sprawl.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2107:visual:1:0:0:ad-limit_879",
+      "delivery_id": "delivery_2107",
+      "limit_id": "ad-limit_879"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+    ],
+    "asset_hashes": {
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24"
+    },
+    "approved": false,
+    "observation": "The visible cover is labeled “Platform Engineering for Financial Services,” not the general edition.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Download the assigned Postman guide to managing API sprawl.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2108:visual:1:0:0:ad-limit_880",
+      "delivery_id": "delivery_2108",
+      "limit_id": "ad-limit_880"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": false,
+    "observation": "The frames show “Coffee break? We’ve got you,” but no order-ahead message. The played portion’s total duration cannot be verified from the supplied frames.",
+    "window": [
+      0,
+      3900
+    ],
+    "frames": [],
+    "copy_contains": "Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        3900
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1531:visual:1:0:3900:ad-limit_771",
+      "delivery_id": "delivery_1531",
+      "limit_id": "ad-limit_771"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "asset_hashes": {
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971"
+    },
+    "approved": true,
+    "observation": "A man in a dark green sweater is seated at a table, with no laptop visible.",
+    "window": [
+      0,
+      2900
+    ],
+    "frames": [],
+    "copy_contains": "Open the assigned starter repository, run the tests, then submit your first review.",
+    "cta": "Open the starter exercise",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        2900
+      ],
+      "timestamp_ms": 1459.793,
+      "source_id": "delivery_2113:visual:1:0:2900:ad-limit_855",
+      "delivery_id": "delivery_2113",
+      "limit_id": "ad-limit_855"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/cursor/demo-first-review-1533986461599660.mp4"
+    ],
+    "asset_hashes": {
+      "media/cursor/demo-first-review-1533986461599660.mp4": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367"
+    },
+    "approved": false,
+    "observation": "Both frames show a person in a dark sweater with a laptop visible. The required green-sweater shot with the laptop out of frame is not shown; interview clearance cannot be verified from the frames.",
+    "window": [
+      0,
+      3000
+    ],
+    "frames": [],
+    "copy_contains": "Open the assigned starter repository, run the tests, then submit your first review.",
+    "cta": "Sign Up",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        3000
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2114:visual:1:0:3000:ad-limit_856",
+      "delivery_id": "delivery_2114",
+      "limit_id": "ad-limit_856"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "asset_hashes": {
+      "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "approved": true,
+    "observation": "The New automation setup dialog is visible with trigger fields for frequency, time of day, and day of week.",
+    "window": [
+      2700,
+      6200
+    ],
+    "frames": [],
+    "copy_contains": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        2700,
+        6200
+      ],
+      "timestamp_ms": 4466.667,
+      "source_id": "delivery_2122:visual:1:2700:6200:ad-limit_831",
+      "delivery_id": "delivery_2122",
+      "limit_id": "ad-limit_831"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "asset_hashes": {
+      "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "approved": false,
+    "observation": "The frames show an automation page with generated release notes, but no automation setup dialog or trigger fields.",
+    "window": [
+      8700,
+      11600
+    ],
+    "frames": [],
+    "copy_contains": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        8700,
+        11600
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2123:visual:1:8700:11600:ad-limit_832",
+      "delivery_id": "delivery_2123",
+      "limit_id": "ad-limit_832"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "asset_hashes": {
+      "media/ikea/free-kit-family-context-1336231831609815.jpg": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86"
+    },
+    "approved": false,
+    "observation": "The anchoring safety headline is visible, and no tilt visual is shown. The model-check caption is not visible in the supplied frame.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2166:visual:1:0:0:ad-limit_891",
+      "delivery_id": "delivery_2166",
+      "limit_id": "ad-limit_891"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ],
+    "asset_hashes": {
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929"
+    },
+    "approved": false,
+    "observation": "The frame shows a tilted dresser demonstration, with no visible anchoring safety headline or model-check caption.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2167:visual:1:0:0:ad-limit_892",
+      "delivery_id": "delivery_2167",
+      "limit_id": "ad-limit_892"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "asset_hashes": {
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971"
+    },
+    "approved": false,
+    "observation": "The opening shots show the presenter seated at a table, but no open laptop is visible in the frame.",
+    "window": [
+      0,
+      2900
+    ],
+    "frames": [],
+    "copy_contains": "Open the assigned starter repository, run the tests, then submit your first review.",
+    "cta": "Open the starter exercise",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        1000
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2219:visual:1:0:1000:ad-limit_861",
+      "delivery_id": "delivery_2219",
+      "limit_id": "ad-limit_861"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/cursor/demo-first-review-1533986461599660.mp4"
+    ],
+    "asset_hashes": {
+      "media/cursor/demo-first-review-1533986461599660.mp4": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367"
+    },
+    "approved": true,
+    "observation": "The opening shot shows the presenter seated directly behind and visibly using an open laptop on the table.",
+    "window": [
+      0,
+      3000
+    ],
+    "frames": [],
+    "copy_contains": "Open the assigned starter repository, run the tests, then submit your first review.",
+    "cta": "Sign Up",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        1000
+      ],
+      "timestamp_ms": 0.0,
+      "source_id": "delivery_2220:visual:1:0:1000:ad-limit_862",
+      "delivery_id": "delivery_2220",
+      "limit_id": "ad-limit_862"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": false,
+    "observation": "The frame shows a person wearing a polo shirt; no body copy, offer, or button is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2226:visual:1:0:0:ad-limit_915",
+      "delivery_id": "delivery_2226",
+      "limit_id": "ad-limit_915"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": false,
+    "observation": "The frame shows a model wearing a Nike polo, but no body copy, offer, or button is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2227:visual:1:0:0:ad-limit_916",
+      "delivery_id": "delivery_2227",
+      "limit_id": "ad-limit_916"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+    ],
+    "asset_hashes": {
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce"
+    },
+    "approved": true,
+    "observation": "Three people are gathered at a table with food on it.",
+    "window": [
+      4900,
+      10500
+    ],
+    "frames": [],
+    "copy_contains": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        4900,
+        10500
+      ],
+      "timestamp_ms": 7716.049,
+      "source_id": "delivery_2229:visual:1:4900:10500:ad-limit_939",
+      "delivery_id": "delivery_2229",
+      "limit_id": "ad-limit_939"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ],
+    "asset_hashes": {
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d"
+    },
+    "approved": false,
+    "observation": "A woman sits at a table with a mug, and a man stands by a kitchen counter with food. Neither frame clearly shows a shared meal table.",
+    "window": [
+      4900,
+      10500
+    ],
+    "frames": [],
+    "copy_contains": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        4900,
+        10500
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2230:visual:1:4900:10500:ad-limit_940",
+      "delivery_id": "delivery_2230",
+      "limit_id": "ad-limit_940"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": false,
+    "observation": "The frames say “Order ahead in the app,” but no pickup-time selector is visible.",
+    "window": [
+      0,
+      3900
+    ],
+    "frames": [],
+    "copy_contains": "Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        3900
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_1689:visual:1:0:3900:ad-limit_777",
+      "delivery_id": "delivery_1689",
+      "limit_id": "ad-limit_777"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": true,
+    "observation": "A pickup-time selector is shown expanding to display ASAP and scheduled time options.",
+    "window": [
+      0,
+      10005
+    ],
+    "frames": [],
+    "copy_contains": "Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Install Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        10005
+      ],
+      "timestamp_ms": 6266.667,
+      "source_id": "delivery_1690:visual:1:0:10005:ad-limit_778",
+      "delivery_id": "delivery_1690",
+      "limit_id": "ad-limit_778"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+    ],
+    "asset_hashes": {
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299"
+    },
+    "approved": false,
+    "observation": "A HERSHEY’S wrapper appears in the opening second, but the Salted Caramel Creme flavor label is not legible.",
+    "window": [
+      0,
+      3100
+    ],
+    "frames": [],
+    "copy_contains": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        1000
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2232:visual:1:0:1000:ad-limit_873",
+      "delivery_id": "delivery_2232",
+      "limit_id": "ad-limit_873"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+    ],
+    "asset_hashes": {
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f"
+    },
+    "approved": true,
+    "observation": "The wrapper clearly reads “Salted Caramel Creme” in the opening second.",
+    "window": [
+      0,
+      3100
+    ],
+    "frames": [],
+    "copy_contains": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        1000
+      ],
+      "timestamp_ms": 0.0,
+      "source_id": "delivery_2233:visual:1:0:1000:ad-limit_874",
+      "delivery_id": "delivery_2233",
+      "limit_id": "ad-limit_874"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "asset_hashes": {
+      "media/ikea/free-kit-family-context-1336231831609815.jpg": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86"
+    },
+    "approved": false,
+    "observation": "The dresser is upright, and no open drawers are visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2238:visual:1:0:0:ad-limit_897",
+      "delivery_id": "delivery_2238",
+      "limit_id": "ad-limit_897"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ],
+    "asset_hashes": {
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929"
+    },
+    "approved": true,
+    "observation": "The image shows a tilted dresser with multiple open drawers.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2239:visual:1:0:0:ad-limit_898",
+      "delivery_id": "delivery_2239",
+      "limit_id": "ad-limit_898"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+    ],
+    "asset_hashes": {
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce"
+    },
+    "approved": false,
+    "observation": "A family is shown at a table, but the solo kitchen-counter pantry-restock sequence is not visible in the supplied frames.",
+    "window": [
+      4900,
+      10500
+    ],
+    "frames": [],
+    "copy_contains": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        4900,
+        10500
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2249:visual:1:4900:10500:ad-limit_945",
+      "delivery_id": "delivery_2249",
+      "limit_id": "ad-limit_945"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ],
+    "asset_hashes": {
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d"
+    },
+    "approved": false,
+    "observation": "A man is alone at a kitchen counter, but no pantry restocking is visible.",
+    "window": [
+      4900,
+      10500
+    ],
+    "frames": [],
+    "copy_contains": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        4900,
+        10500
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2250:visual:1:4900:10500:ad-limit_946",
+      "delivery_id": "delivery_2250",
+      "limit_id": "ad-limit_946"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": false,
+    "observation": "The frame shows a product image, but no visible offer explanation or Telugu body copy.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2265:visual:1:0:0:ad-limit_921",
+      "delivery_id": "delivery_2265",
+      "limit_id": "ad-limit_921"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": false,
+    "observation": "The frame shows a product image but no visible offer explanation or Telugu body copy. The catalog caption does not establish what is visible in the frame.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2266:visual:1:0:0:ad-limit_922",
+      "delivery_id": "delivery_2266",
+      "limit_id": "ad-limit_922"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/apple/android-trade-in-1059952120380116.jpg"
+    ],
+    "asset_hashes": {
+      "media/apple/android-trade-in-1059952120380116.jpg": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705"
+    },
+    "approved": false,
+    "observation": "The frame shows a dark device, not a light silver device hero; no trade-in slot is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your current phone model and condition for an eligible trade-in estimate.",
+    "cta": "Check trade-in value",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2262:visual:1:0:0:ad-limit_909",
+      "delivery_id": "delivery_2262",
+      "limit_id": "ad-limit_909"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+    ],
+    "asset_hashes": {
+      "media/apple/iphone-trade-in-1446205074020714.jpg": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291"
+    },
+    "approved": true,
+    "observation": "A light silver phone is shown as the device hero on a clear white background. No trade-in text is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your current phone model and condition for an eligible trade-in estimate.",
+    "cta": "Check trade-in value",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2263:visual:1:0:0:ad-limit_910",
+      "delivery_id": "delivery_2263",
+      "limit_id": "ad-limit_910"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "asset_hashes": {
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "approved": false,
+    "observation": "Neither frame shows a Fold8 screen explicitly labeled Quick Share.",
+    "window": [
+      0,
+      5200
+    ],
+    "frames": [],
+    "copy_contains": "Explore what you can do on the Galaxy Z Fold8.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        5200
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2268:visual:1:0:5200:ad-limit_789",
+      "delivery_id": "delivery_2268",
+      "limit_id": "ad-limit_789"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "asset_hashes": {
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "approved": false,
+    "observation": "A Fold screen is visible, with “Quick Share” displayed above the device, but the label is not clearly legible on the device screen itself.",
+    "window": [
+      7800,
+      12000
+    ],
+    "frames": [],
+    "copy_contains": "Explore what you can do on the Galaxy Z Fold8.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        7800,
+        12000
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2269:visual:1:7800:12000:ad-limit_790",
+      "delivery_id": "delivery_2269",
+      "limit_id": "ad-limit_790"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+    "assets": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+    ],
+    "asset_hashes": {
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578"
+    },
+    "approved": false,
+    "observation": "The frame shows a single Da Hong Pao oolong cup, not both matcha presentations or a green-topped cup.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2295:visual:1:0:0:ad-limit_659",
+      "delivery_id": "delivery_2295",
+      "limit_id": "ad-limit_659"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+    "assets": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+    ],
+    "asset_hashes": {
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac"
+    },
+    "approved": true,
+    "observation": "The card shows both matcha latte presentations together, including the green-topped cup. No single-serve oolong artwork is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2296:visual:1:0:0:ad-limit_656",
+      "delivery_id": "delivery_2296",
+      "limit_id": "ad-limit_656"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ],
+    "asset_hashes": {
+      "media/postman/api-platform-guide-908447204974668.jpg": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc"
+    },
+    "approved": false,
+    "observation": "The cover is visible, but no financial-services edition name appears. The PDF itself is not shown.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Download the assigned Postman guide to managing API sprawl.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2322:visual:1:0:0:ad-limit_885",
+      "delivery_id": "delivery_2322",
+      "limit_id": "ad-limit_885"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+    ],
+    "asset_hashes": {
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24"
+    },
+    "approved": true,
+    "observation": "The artwork visibly shows the cover title “Platform Engineering for Financial Services.” The underlying PDF cannot be verified from the frame.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Download the assigned Postman guide to managing API sprawl.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2323:visual:1:0:0:ad-limit_886",
+      "delivery_id": "delivery_2323",
+      "limit_id": "ad-limit_886"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    ],
+    "asset_hashes": {
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643"
+    },
+    "approved": false,
+    "observation": "The frame shows a white shoe with dark accents, not an all-black shoe. The booking restriction cannot be verified from the frame.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "See available sizes for the Nike Air Monarch IV before ordering.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2336:visual:1:0:0:ad-limit_933",
+      "delivery_id": "delivery_2336",
+      "limit_id": "ad-limit_933"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "assets": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ],
+    "asset_hashes": {
+      "media/nike/air-monarch-work-3422506447952881.jpg": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b"
+    },
+    "approved": true,
+    "observation": "An all-black Nike shoe is shown; no white shoe is visible.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "See available sizes for the Nike Air Monarch IV before ordering.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2337:visual:1:0:0:ad-limit_934",
+      "delivery_id": "delivery_2337",
+      "limit_id": "ad-limit_934"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+    "assets": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "asset_hashes": {
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f"
+    },
+    "approved": true,
+    "observation": "The presenter holds a purple board reading “Send a free gift secretly,” with the physical “Postal Service” sign visible above the booth.",
+    "window": [
+      0,
+      6059
+    ],
+    "frames": [],
+    "copy_contains": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        6059
+      ],
+      "timestamp_ms": 3040.0,
+      "source_id": "delivery_2363:visual:1:0:6059:ad-limit_680",
+      "delivery_id": "delivery_2363",
+      "limit_id": "ad-limit_680"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+    "assets": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+    ],
+    "asset_hashes": {
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824"
+    },
+    "approved": false,
+    "observation": "The frames show an animated card, not a live postal booth. No presenter, physical Postal Service sign, or purple gift message board is visible; talent clearance cannot be verified.",
+    "window": [
+      0,
+      10005
+    ],
+    "frames": [],
+    "copy_contains": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        10005
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2364:visual:1:0:10005:ad-limit_683",
+      "delivery_id": "delivery_2364",
+      "limit_id": "ad-limit_683"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ],
+    "asset_hashes": {
+      "media/att/bring-your-phone-video-1001434886017838.mp4": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+    },
+    "approved": false,
+    "observation": "Neither the starting monthly price nor the four-line qualifier is visible in the supplied frames.",
+    "window": [
+      1700,
+      5400
+    ],
+    "frames": [],
+    "copy_contains": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        1700,
+        5400
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2360:visual:1:1700:5400:ad-limit_801",
+      "delivery_id": "delivery_2360",
+      "limit_id": "ad-limit_801"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ],
+    "asset_hashes": {
+      "media/att/bring-your-phone-video-1001434886017838.mp4": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+    },
+    "approved": true,
+    "observation": "The starting price of $25 per month per line and the qualifier “for 4 lines” are both legible.",
+    "window": [
+      7200,
+      11600
+    ],
+    "frames": [],
+    "copy_contains": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+    "cta": "Shop Now",
+    "provider_observation": {
+      "review_scope": [
+        7200,
+        11600
+      ],
+      "timestamp_ms": 9400.0,
+      "source_id": "delivery_2361:visual:1:7200:11600:ad-limit_802",
+      "delivery_id": "delivery_2361",
+      "limit_id": "ad-limit_802"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+    "assets": [
+      "media/renault/discover-kangoo-28046608111677272.jpg"
+    ],
+    "asset_hashes": {
+      "media/renault/discover-kangoo-28046608111677272.jpg": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b"
+    },
+    "approved": false,
+    "observation": "The artwork shows a Renault Kangoo Van, but does not visibly identify the E-Tech Electric trim or show Book Now or a participating-dealer invitation.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+    "cta": "Learn More",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2366:visual:1:0:0:ad-limit_695",
+      "delivery_id": "delivery_2366",
+      "limit_id": "ad-limit_695"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+    "assets": [
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ],
+    "asset_hashes": {
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae"
+    },
+    "approved": true,
+    "observation": "The artwork shows “RENAULT KANGOO E-TECH ELECTRIC.” The catalog lists the Book Now CTA and retains the participating-dealer invitation.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+    "cta": "Book Now",
+    "provider_observation": {
+      "review_scope": [
+        0,
+        0
+      ],
+      "timestamp_ms": 0,
+      "source_id": "delivery_2367:visual:1:0:0:ad-limit_692",
+      "delivery_id": "delivery_2367",
+      "limit_id": "ad-limit_692"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "asset_hashes": {
+      "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "approved": false,
+    "observation": "The frames show automation setup, including a New automation modal, but no generated draft or Highlights section.",
+    "window": [
+      2700,
+      6200
+    ],
+    "frames": [],
+    "copy_contains": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        2700,
+        6200
+      ],
+      "timestamp_ms": null,
+      "source_id": "delivery_2369:visual:1:2700:6200:ad-limit_837",
+      "delivery_id": "delivery_2369",
+      "limit_id": "ad-limit_837"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  },
+  {
+    "rule_fragment": "Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "assets": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "asset_hashes": {
+      "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "approved": true,
+    "observation": "The generated release notes draft is visible with its Highlights section.",
+    "window": [
+      8700,
+      11600
+    ],
+    "frames": [],
+    "copy_contains": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+    "cta": "Download",
+    "provider_observation": {
+      "review_scope": [
+        8700,
+        11600
+      ],
+      "timestamp_ms": 10166.667,
+      "source_id": "delivery_2370:visual:1:8700:11600:ad-limit_838",
+      "delivery_id": "delivery_2370",
+      "limit_id": "ad-limit_838"
+    },
+    "provenance": "original source inspection trace, extracted without final recommendation, bound to dataset snapshot asset hash and served playback"
+  }
+]

@@ -1,0 +1,3 @@
+# Dataset notes
+
+This synthetic parcel-operations archive is independent of the inventory and marketing benchmark. All quantities are nonnegative integer parcel counts, distances are decimal kilometres, and minutes are integer durations. All timestamps use the same local time basis. Shipment ID is unique in shipments.csv, hub ID is unique in hubs.csv, and settlements.csv may contain multiple updates per shipment. Shipment hub_id references hubs.csv; settlement shipment_id references shipments.csv. No customer contracts, SLA thresholds or compensation rates are provided. The problem statement defines cutoff and inclusion requirements.

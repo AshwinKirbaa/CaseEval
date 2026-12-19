@@ -1,0 +1,10 @@
+{
+  "asset": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+  "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+  "crop": "media-evidence/amul-top-76-percent.png",
+  "crop_sha256": "dcebf7c6500151c9cc5673b10887d77ec533f2376c0add12d7e35ce363f84d68",
+  "crop_height_pct": 76,
+  "full_observation": "Full image bottom address reads Plot No.-29, Gutta No-170, Mahaveer Nagar CIDCO, Waluj Mahanagar, Sambhajinagar, Maharashtra 431136; not the requested Nashik address.",
+  "crop_observation": "Top 76% retains Amul storefront and Your Favourite Flavours, Now Closer to You text. The bottom address is absent; no other store address appears in inspected crop.",
+  "provenance": "assistant inspected full source image and exact FFmpeg top crop"
+}

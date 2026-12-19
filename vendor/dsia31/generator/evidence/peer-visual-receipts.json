@@ -1,0 +1,65 @@
+[
+  {
+    "asset": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "sha256": "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5",
+    "modality": "visual_still",
+    "observation": "Large headline above three holiday shopping bags emphasizes an offer and conditions.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/meesho/first-order-offer-953573607005202.jpg",
+    "sha256": "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4",
+    "modality": "visual_still",
+    "observation": "A single red-and-cream outfit is shown against a white background, making the product easy to identify.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "sha256": "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68",
+    "modality": "visual_still",
+    "observation": "A presenter holds a dark open-ear clip close to the camera; the product is foregrounded.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+    "sha256": "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91",
+    "modality": "visual_still",
+    "observation": "A large centered watch sits on a yellow gift-tag graphic with holiday ornaments.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+    "sha256": "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279",
+    "modality": "visual_still",
+    "observation": "Wrapped gifts surround a Christmas tree and the headline reads Chocolate Gifts Delivered to your Door.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/square/merchant-payment-setup-1430259711995845.jpg",
+    "sha256": "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc",
+    "modality": "visual_still",
+    "observation": "The image says Easy to set up. Ready to sell. above a merchant counter scene.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "sha256": "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7",
+    "modality": "visual_still",
+    "observation": "A product close-up and a message bubble reading You're glowing show a specific use case.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+    "sha256": "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde",
+    "modality": "visual_still",
+    "observation": "An open electric van shows boxes in the cargo space beside two workers; headline CLOCK IN, FULLY CHARGED.",
+    "provenance": "assistant inspected actual source image in this run"
+  },
+  {
+    "asset": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+    "sha256": "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f",
+    "modality": "visual_still",
+    "observation": "A customer holds a breakfast sandwich and iced drink; overlay identifies Dunkin's $6 Meal Deal.",
+    "provenance": "assistant inspected actual source image in this run"
+  }
+]

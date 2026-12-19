@@ -1,0 +1,13 @@
+shipment_id,hub_id,zone,service,status,parcels,distance_km,minutes,attempted,delivered
+S01,H1,north,express,completed,12,18.5,40,12,11
+S02,H2,south,standard,completed,20,25,75,20,18
+S03,H1,north,standard,cancelled,8,12,0,0,0
+S04,H3,east,express,completed,6,9.5,30,6,6
+S05,H2,south,express,completed,10,15,50,10,9
+S06,H3,east,standard,completed,15,30,90,15,12
+S07,H1,north,express,completed,9,14,35,9,8
+S08,H4,west,standard,completed,4,7.5,60,4,4
+S09,H4,west,express,cancelled,7,11,0,0,0
+S10,H2,south,standard,completed,18,20,65,18,17
+S11,H3,east,express,completed,8,10,45,8,7
+S12,H1,north,standard,completed,11,22,80,11,10

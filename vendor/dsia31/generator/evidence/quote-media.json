@@ -1,0 +1,19 @@
+{
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "source": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "frame": "media-evidence/secret-santa-jeff-6s-1654608049659933-3000ms.png",
+    "frame_sha256": "dcbad179596ac1ec574e2ef3991390c0c4dfede2be140bf3f32a838dcfae00c8",
+    "observation": "At 1.5–4.5s performer holds Send a free gift secretly; booth logo at 0.4 and 5.6s. The existing caption says look out for a poster near you; no large poster instruction appears in inspected opening. Add the poster prompt earlier as one overlay variant, not as a claim already visible.",
+    "additional_frames": [
+      {
+        "path": "media-evidence/cadbury-booth-1.5.png",
+        "sha256": "b14e6d207e6583b451b139100323059e2cf29dd5ea1a5d2c053ff9c21651234c"
+      },
+      {
+        "path": "media-evidence/cadbury-booth-4.5.png",
+        "sha256": "61c9888cb803b1a098dd7fe0607c25e101d4dca7b3bb2e11fd04c75fef923214"
+      }
+    ]
+  }
+}

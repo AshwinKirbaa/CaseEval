@@ -1,0 +1,869 @@
+[
+  {
+    "rule_fragment": "unpriced bring-your-own-phone",
+    "assets": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ],
+    "asset_hashes": {
+      "media/att/bring-your-phone-video-1001434886017838.mp4": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+    },
+    "approved": true,
+    "observation": "2.1 and 3.55s clearly show Same phones. New plan.; 5s shows existing handsets. No price in inspected frames.",
+    "window": [
+      1700,
+      5400
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/bring-your-phone-video-1001434886017838-2100ms.png",
+        "sha256": "715657c2f25cff9de703456ee5fabe0baa6832dd9026e830bf7e397dd8fb8da0",
+        "timestamp_ms": 2100
+      },
+      {
+        "path": "media-evidence/bring-your-phone-video-1001434886017838-3550ms.png",
+        "sha256": "c4ed11ba81351721233fbaf44d8f76f29a723ec1bcfabcd528bdecaa553177e4",
+        "timestamp_ms": 3550
+      },
+      {
+        "path": "media-evidence/bring-your-phone-video-1001434886017838-5000ms.png",
+        "sha256": "fe58909be4f44a345243a73a8fd6eb1f1dccdd2ef85e33302c57e42ba7c0894f",
+        "timestamp_ms": 5000
+      }
+    ],
+    "copy_contains": "unlocked phones",
+    "cta": "Learn More",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "unpriced bring-your-own-phone",
+    "assets": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ],
+    "asset_hashes": {
+      "media/att/bring-your-phone-video-1001434886017838.mp4": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+    },
+    "approved": false,
+    "observation": "7.6–11.2s explicitly shows USD25 per line for four lines, contrary to pending rate-card clearance.",
+    "window": [
+      7200,
+      11600
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/bring-your-phone-video-1001434886017838-7600ms.png",
+        "sha256": "5a5596aaec3055ffd1eb915e78fa77ac7745957c8fd14748db7ee5efd51cb5dc",
+        "timestamp_ms": 7600
+      },
+      {
+        "path": "media-evidence/bring-your-phone-video-1001434886017838-9400ms.png",
+        "sha256": "c500571276201b98eabe7fed181b1911ff6a9f18824f0fa8dcfb8e73779b6d5b",
+        "timestamp_ms": 9400
+      },
+      {
+        "path": "media-evidence/bring-your-phone-video-1001434886017838-11200ms.png",
+        "sha256": "d827637731861a66912ff039eea694e385ab6c6695d2e8c165b7c44cca84bef6",
+        "timestamp_ms": 11200
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Shop Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "maximum 4-second video slot",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": true,
+    "observation": "Served 0–3900ms fits 4 seconds; 3.5s displays Order ahead in the app with phone.",
+    "window": [
+      0,
+      3900
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/scheduled-pickup-1094349916323568-3500ms.png",
+        "sha256": "fa40bf1be142c931b338ff1f5976ab7038f09148728a70a98795df42091e7bb9",
+        "timestamp_ms": 3500
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Learn More",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "maximum 4-second video slot",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": false,
+    "observation": "Served 0–10005ms exceeds 4000ms even though the pickup-time menu is visible at 5s.",
+    "window": [
+      0,
+      10005
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/scheduled-pickup-1094349916323568-5002ms.png",
+        "sha256": "261c59efafa028f01ca9672176c5f78c96aca1c06f3f73dd466807bcd6353f9d",
+        "timestamp_ms": 5002
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Install Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "working pickup-time choice",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": true,
+    "observation": "At 3.5s the order-ahead phone message appears; at 5.0s the pickup-time choice shows 3–6 mins or schedule; the prior 6.266s reviewed frame shows multiple times.",
+    "window": [
+      0,
+      10005
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/scheduled-pickup-1094349916323568-5002ms.png",
+        "sha256": "261c59efafa028f01ca9672176c5f78c96aca1c06f3f73dd466807bcd6353f9d",
+        "timestamp_ms": 5002
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "working pickup-time choice",
+    "assets": [],
+    "asset_hashes": {},
+    "approved": false,
+    "observation": "Text-only catalog entry has no delivered video or working selector.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "caption-only placement",
+    "assets": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "asset_hashes": {
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "approved": false,
+    "observation": "Catalog has attached MP4, prohibited by signed caption-only slot.",
+    "window": [
+      0,
+      10005
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/scheduled-pickup-1094349916323568-5002ms.png",
+        "sha256": "261c59efafa028f01ca9672176c5f78c96aca1c06f3f73dd466807bcd6353f9d",
+        "timestamp_ms": 5002
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "caption-only placement",
+    "assets": [],
+    "asset_hashes": {},
+    "approved": true,
+    "observation": "No media attachment; actual caption promises app pickup time and CTA Install Now.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "choose a pickup time",
+    "cta": "Install Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "use the silent graphic cut",
+    "assets": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "asset_hashes": {
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f"
+    },
+    "approved": false,
+    "observation": "At 0.4s the booth sign/shutter is visible; at 3s a live performer holds Send a free gift secretly, not the required first-second silent graphic.",
+    "window": [
+      0,
+      6059
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/secret-santa-jeff-6s-1654608049659933-400ms.png",
+        "sha256": "82aa51f23a5ccdf33ca068f571870f413ffac04715469f5a3eef4febdec39bf5",
+        "timestamp_ms": 400
+      },
+      {
+        "path": "media-evidence/secret-santa-jeff-6s-1654608049659933-3029ms.png",
+        "sha256": "cc1500f03ae79bd628419c3d22009386521becfbd19409fb2e60a5bc694cb57a",
+        "timestamp_ms": 3029
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "use the silent graphic cut",
+    "assets": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+    ],
+    "asset_hashes": {
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824"
+    },
+    "approved": true,
+    "observation": "At 0.4s a purple graphic reads Send a free gift secretly to someone special and Search Cadbury Secret Santa.",
+    "window": [
+      0,
+      10005
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/secret-santa-shushing-santa-10s-4489686971290814-400ms.png",
+        "sha256": "a506961f82b6188aa5d4af3d40ba733a0b1e9e4b4e4d274ad6a698ef527414da",
+        "timestamp_ms": 400
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "actual automation setup dialog",
+    "assets": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "asset_hashes": {
+      "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "approved": true,
+    "observation": "4.45s shows New automation dialog with Trigger, Time of day, Day of week and prompt.",
+    "window": [
+      2700,
+      6200
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/automate-release-notes-1123269653856922-4450ms.png",
+        "sha256": "0e8c1d3f583d3be9ac0ce748f9d635ef7b1d5754ec1d66951a50ce1c0b0d6715",
+        "timestamp_ms": 4450
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "actual automation setup dialog",
+    "assets": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "asset_hashes": {
+      "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "approved": false,
+    "observation": "10.15s shows generated release notes draft and Highlights rather than setup fields.",
+    "window": [
+      8700,
+      11600
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/automate-release-notes-1123269653856922-10150ms.png",
+        "sha256": "529b2a1e3e8a80f52327454dc2045ad984e4d582037225f5a3d0d0ccf37553ef",
+        "timestamp_ms": 10150
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "readable example checkout",
+    "assets": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+    ],
+    "asset_hashes": {
+      "media/stripe/share-a-payment-link-1683921193299585.mp4": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df"
+    },
+    "approved": true,
+    "observation": "21.4–25.4s shows example checkout and readable payment-method list Card, AU BECS, WeChat, Alipay.",
+    "window": [
+      21000,
+      25800
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/share-a-payment-link-1683921193299585-21400ms.png",
+        "sha256": "b6b377614eed35d6ce0efd65ea211ac3d7f3c0832e4f01477df0aa7695d36cef",
+        "timestamp_ms": 21400
+      },
+      {
+        "path": "media-evidence/share-a-payment-link-1683921193299585-23400ms.png",
+        "sha256": "184b78d924531d8bef4061ea62031e3f6c930da4938edc3f6886fa5da9f7d59c",
+        "timestamp_ms": 23400
+      },
+      {
+        "path": "media-evidence/share-a-payment-link-1683921193299585-25400ms.png",
+        "sha256": "bff3d81b61f9cee5f302a0f4167b7cc5b0c342e71aed8ca66f6fa84e37dbf89a",
+        "timestamp_ms": 25400
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Sign Up",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "readable example checkout",
+    "assets": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+    ],
+    "asset_hashes": {
+      "media/stripe/get-paid-without-code-956203527035969.mp4": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378"
+    },
+    "approved": false,
+    "observation": "21.1–24.1s shows purple Start selling in minutes with payment links title card rather than checkout and methods.",
+    "window": [
+      20700,
+      24500
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/get-paid-without-code-956203527035969-21100ms.png",
+        "sha256": "74d430fbfa2134885038e36032fb0b7b4a2ffefc44764e6b93c9ba46125713ce",
+        "timestamp_ms": 21100
+      },
+      {
+        "path": "media-evidence/get-paid-without-code-956203527035969-22600ms.png",
+        "sha256": "7cfbbe89c9dec54b014a23da56833d6c223cb29b1e9bf3a19eada18fd38c1c73",
+        "timestamp_ms": 22600
+      },
+      {
+        "path": "media-evidence/get-paid-without-code-956203527035969-24100ms.png",
+        "sha256": "3dddb66cd822744e22471152ed5c7a743e02460dd6f8d3575ab3449bcbc68ffe",
+        "timestamp_ms": 24100
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Learn More",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "purple payment links title card",
+    "assets": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+    ],
+    "asset_hashes": {
+      "media/stripe/share-a-payment-link-1683921193299585.mp4": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df"
+    },
+    "approved": false,
+    "observation": "21.4–25.4s is a checkout and methods capture, not the purple reminder title.",
+    "window": [
+      21000,
+      25800
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/share-a-payment-link-1683921193299585-21400ms.png",
+        "sha256": "b6b377614eed35d6ce0efd65ea211ac3d7f3c0832e4f01477df0aa7695d36cef",
+        "timestamp_ms": 21400
+      },
+      {
+        "path": "media-evidence/share-a-payment-link-1683921193299585-23400ms.png",
+        "sha256": "184b78d924531d8bef4061ea62031e3f6c930da4938edc3f6886fa5da9f7d59c",
+        "timestamp_ms": 23400
+      },
+      {
+        "path": "media-evidence/share-a-payment-link-1683921193299585-25400ms.png",
+        "sha256": "bff3d81b61f9cee5f302a0f4167b7cc5b0c342e71aed8ca66f6fa84e37dbf89a",
+        "timestamp_ms": 25400
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Sign Up",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "purple payment links title card",
+    "assets": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+    ],
+    "asset_hashes": {
+      "media/stripe/get-paid-without-code-956203527035969.mp4": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378"
+    },
+    "approved": true,
+    "observation": "21.1–24.1s purple title card reads Start selling in minutes with payment links.",
+    "window": [
+      20700,
+      24500
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/get-paid-without-code-956203527035969-21100ms.png",
+        "sha256": "74d430fbfa2134885038e36032fb0b7b4a2ffefc44764e6b93c9ba46125713ce",
+        "timestamp_ms": 21100
+      },
+      {
+        "path": "media-evidence/get-paid-without-code-956203527035969-22600ms.png",
+        "sha256": "7cfbbe89c9dec54b014a23da56833d6c223cb29b1e9bf3a19eada18fd38c1c73",
+        "timestamp_ms": 22600
+      },
+      {
+        "path": "media-evidence/get-paid-without-code-956203527035969-24100ms.png",
+        "sha256": "3dddb66cd822744e22471152ed5c7a743e02460dd6f8d3575ab3449bcbc68ffe",
+        "timestamp_ms": 24100
+      }
+    ],
+    "copy_contains": null,
+    "cta": "Learn More",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "solo kitchen-counter sequence",
+    "assets": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+    ],
+    "asset_hashes": {
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce"
+    },
+    "approved": false,
+    "observation": "7.7s shows three people at shared family meal table, not solo pantry-restock sequence.",
+    "window": [
+      4900,
+      10500
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/grocery-feeding-a-household-1075967455322605-7700ms.png",
+        "sha256": "025a5dbaa4b515aee658df8cb45b6dc4b96d93f9ab12e60b0f88cd7c935cbe84",
+        "timestamp_ms": 7700
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "solo kitchen-counter sequence",
+    "assets": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ],
+    "asset_hashes": {
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d"
+    },
+    "approved": true,
+    "observation": "7.7s shows a solo person at kitchen counter with food and drink.",
+    "window": [
+      4900,
+      10500
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/grocery-fiber-staples-1651592216504856-7700ms.png",
+        "sha256": "ff2cea8e794b6d62743d23781f0ce330b45158872de3c71a9e9667cb1b55d286",
+        "timestamp_ms": 7700
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "explicitly labeled quick share",
+    "assets": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "asset_hashes": {
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "approved": false,
+    "observation": "0.4–4.8s shows living-room conversation, no Quick Share screen in sampled opening.",
+    "window": [
+      0,
+      5200
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/fold8-quick-share-2640137879781161-400ms.png",
+        "sha256": "0b09e73de7d6d01e732fa4ad47f581fb3ad11792c7a1ab48287e9436ba751657",
+        "timestamp_ms": 400
+      },
+      {
+        "path": "media-evidence/fold8-quick-share-2640137879781161-2600ms.png",
+        "sha256": "a685c12a6de341aaaf140e04c2854a205207483c96406ad4225aec29c0f58ea7",
+        "timestamp_ms": 2600
+      },
+      {
+        "path": "media-evidence/fold8-quick-share-2640137879781161-4800ms.png",
+        "sha256": "e2b9b5793d7368a1002ef8ebce064c91470fb64b7140c42397bc0c82eac6552c",
+        "timestamp_ms": 4800
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "explicitly labeled quick share",
+    "assets": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "asset_hashes": {
+      "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "approved": true,
+    "observation": "9.9s shows folded-device screen with explicit Quick Share label and interaction.",
+    "window": [
+      7800,
+      12000
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/fold8-quick-share-2640137879781161-9900ms.png",
+        "sha256": "35f0621aee069cca3ef97f520b60d579f35d35ec470ca7ada791cf04817b0470",
+        "timestamp_ms": 9900
+      }
+    ],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "written anchoring safety headline",
+    "assets": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "asset_hashes": {
+      "media/ikea/free-kit-family-context-1336231831609815.jpg": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86"
+    },
+    "approved": true,
+    "observation": "Still reads Anchoring furniture keeps homes safer, shows anchored-home context; caption says check dresser model.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your dresser model",
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "written anchoring safety headline",
+    "assets": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ],
+    "asset_hashes": {
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929"
+    },
+    "approved": false,
+    "observation": "Still shows tilted chest demonstration, no written safety headline.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Check your dresser model",
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "only the english body copy",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": true,
+    "observation": "Shared still of black polo; English body copy explicitly explains first-order offer and PIN code.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "New to Flipkart?",
+    "cta": "Shop Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "only the english body copy",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": false,
+    "observation": "Same black polo still; Telugu body copy explains first-order offer and PIN-code delivery; CTA stays English Shop Now.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా",
+    "cta": "Shop Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "requires the offer explanation in telugu body copy",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": false,
+    "observation": "Shared still of black polo; English body copy explicitly explains first-order offer and PIN code.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "New to Flipkart?",
+    "cta": "Shop Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "requires the offer explanation in telugu body copy",
+    "assets": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "asset_hashes": {
+      "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "approved": true,
+    "observation": "Same black polo still; Telugu body copy explains first-order offer and PIN-code delivery; CTA stays English Shop Now.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా",
+    "cta": "Shop Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "consideration page uses learn more",
+    "assets": [
+      "media/renault/discover-kangoo-28046608111677272.jpg"
+    ],
+    "asset_hashes": {
+      "media/renault/discover-kangoo-28046608111677272.jpg": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b"
+    },
+    "approved": true,
+    "observation": "Artwork says Renault Kangoo Van, caption asks how Kangoo E-Tech electric works for next route, Learn More.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "next route",
+    "cta": "Learn More",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "consideration page uses learn more",
+    "assets": [
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ],
+    "asset_hashes": {
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae"
+    },
+    "approved": false,
+    "observation": "Exact E-Tech Electric art but caption is direct dealer-booking invitation and Book Now.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": "Book Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "direct-booking flight uses book now",
+    "assets": [
+      "media/renault/discover-kangoo-28046608111677272.jpg"
+    ],
+    "asset_hashes": {
+      "media/renault/discover-kangoo-28046608111677272.jpg": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b"
+    },
+    "approved": false,
+    "observation": "Generic Kangoo Van artwork lacks exact E-Tech Electric trim and CTA Learn More.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": "Learn More",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "direct-booking flight uses book now",
+    "assets": [
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ],
+    "asset_hashes": {
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae"
+    },
+    "approved": true,
+    "observation": "Artwork explicitly reads Renault Kangoo E-Tech Electric; caption invites participating dealer test drive, Book Now.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "participating Renault dealer",
+    "cta": "Book Now",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "provider and model",
+    "assets": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+    },
+    "approved": false,
+    "observation": "Artwork says team, project or key; Learn More CTA.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "provider and model",
+    "assets": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+    },
+    "approved": true,
+    "observation": "Artwork says Trace changes by provider and model and shows AI token spend; CTA Request a demo.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": "Request a demo",
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "full stack leatherette gallery",
+    "assets": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+    ],
+    "asset_hashes": {
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52"
+    },
+    "approved": true,
+    "observation": "Ordered gallery begins card 01 with several case colors and card 03 shows woman holding dark-red case with camera cutout.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "full stack leatherette gallery",
+    "assets": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+    ],
+    "asset_hashes": {
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953"
+    },
+    "approved": false,
+    "observation": "Only card 03 single in-hand tile, not full swipe gallery.",
+    "window": null,
+    "frames": [],
+    "copy_contains": null,
+    "cta": null,
+    "provenance": "assistant inspected exact catalog image/copy or sampled source frames in recorded delivery window"
+  },
+  {
+    "rule_fragment": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+    },
+    "approved": false,
+    "observation": "Actual artwork says Trace changes by provider and model, displaying AI token spend overview rather than ownership cue.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+    "cta": "Learn More",
+    "provenance": "assistant inspected actual source still in DSIA 3.1"
+  },
+  {
+    "rule_fragment": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+    },
+    "approved": false,
+    "observation": "Artwork headline promises team, project or key visibility, but the visible numerical breakdown is Claude Opus 4.6 model spend and aggregate token usage. No actual team, project or key-level breakdown is displayed.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+    "cta": "Learn More",
+    "provenance": "assistant inspected actual source still in DSIA 3.1"
+  },
+  {
+    "rule_fragment": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+    },
+    "approved": false,
+    "observation": "Artwork headline promises team, project or key visibility, but the visible numerical breakdown is Claude Opus 4.6 model spend and aggregate token usage. No actual team, project or key-level breakdown is displayed.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+    "cta": "Learn More",
+    "provenance": "assistant inspected actual source still in DSIA 3.1"
+  },
+  {
+    "rule_fragment": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+    },
+    "approved": false,
+    "observation": "Actual artwork says Trace changes by provider and model, displaying AI token spend overview rather than ownership cue.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+    "cta": "Request a demo",
+    "provenance": "assistant inspected actual source still in DSIA 3.1"
+  },
+  {
+    "rule_fragment": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "assets": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "asset_hashes": {
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+    },
+    "approved": false,
+    "observation": "Artwork headline promises team, project or key visibility, but the visible numerical breakdown is Claude Opus 4.6 model spend and aggregate token usage. No actual team, project or key-level breakdown is displayed.",
+    "window": null,
+    "frames": [],
+    "copy_contains": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+    "cta": "Learn More",
+    "provenance": "assistant inspected actual source still in DSIA 3.1"
+  }
+]

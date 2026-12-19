@@ -1,0 +1,311 @@
+[
+  {
+    "asset": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "asset_sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+    "cta": "Install Now",
+    "observation": "Introducing Battle Royale graphic with DraftKings logo and responsible gaming text; caption explores the game format.",
+    "approved_requirements": [
+      "battle royale app visual and wording",
+      "battle royale first-session explainer"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "asset_sha256": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+    "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+    "cta": "Install Now",
+    "observation": "Football/NFL graphic with fantasy lineup and responsible gaming text. Associated caption explicitly says eligible adults can download and see what the first session looks like.",
+    "approved_requirements": [
+      "football-season first-app-session explainer"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+    "cta": "Learn More",
+    "observation": "Person reclines in chair using a laptop; graphic says Cut the bullspend. Caption explicitly describes sandbox campaign from draft to published.",
+    "approved_requirements": [
+      "first sandbox publish walkthrough copy"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+    "cta": "Try the campaign exercise",
+    "observation": "Woman holds mug over a steaming dish; graphic says Cut the bullspend. Associated caption says 3M+ views and no conversions.",
+    "approved_requirements": [
+      "views-without-conversions creative and copy"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+    "cta": "Shop Now",
+    "observation": "Close-up of Apple Watch Series 12, display shows heart-rate number and band; actual caption names Watch Series 12.",
+    "approved_requirements": [
+      "apple watch close-up"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+    "cta": "Shop Now",
+    "observation": "AirPods Max 2 label over a nested arc of headphones in multiple colors; caption names AirPods Max 2.",
+    "approved_requirements": [
+      "airpods max 2 creative"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+    "cta": "Install Now",
+    "observation": "Two fashion models and PUMA logo; caption explicitly asks about early-access drops.",
+    "approved_requirements": [
+      "early-access drop wording and visual"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "ad_copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+    "cta": "Install Now",
+    "observation": "Woman holds a smartphone in purple-lit room; caption says browse what is available and place the first app order.",
+    "approved_requirements": [
+      "first app order browsing wording and visual"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+    "cta": "Learn more",
+    "observation": "At 1s animated festive get-together with reindeer, two people and cans; copy explicitly mentions holidays and participating retailer multipack.",
+    "approved_requirements": [
+      "festive get-together multipack video"
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/festive-plans-1-1141689365129194-1s.png",
+        "sha256": "1cd2cf22681cdccde5a4547016ffb3555572ea01c33999ffedbdb2050b5dfa49",
+        "timestamp_ms": 1000
+      },
+      {
+        "path": "media-evidence/festive-plans-1-1141689365129194-4s.png",
+        "sha256": "e818f3b0383c7a450e65947608ae272b691cfd9e365a33e33e45a32c02331e49",
+        "timestamp_ms": 4000
+      }
+    ],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "asset_sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+    "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+    "cta": "Learn more",
+    "observation": "At 1s similar festive animated scene with cans, people and reindeer; copy explicitly asks weekend shopping and retailer multipack availability.",
+    "approved_requirements": [
+      "weekend retailer availability multipack video"
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/festive-plans-2-4732549503647523-1s.png",
+        "sha256": "08f4d32170af95e4123f85ada414fb4d2f2f43bf5bf52c7c0f338af24757b6d5",
+        "timestamp_ms": 1000
+      },
+      {
+        "path": "media-evidence/festive-plans-2-4732549503647523-4s.png",
+        "sha256": "4ff19ab0038e529bfa9e9234d994f716c4e1938041282fcac194aab6ce54c0ed",
+        "timestamp_ms": 4000
+      }
+    ],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+    "cta": "Learn more",
+    "observation": "Technician working with NVIDIA server equipment; copy names AI factory systems and infrastructure overview.",
+    "approved_requirements": [
+      "ai factory build and infrastructure guide message"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+    "cta": "Download",
+    "observation": "Data-center aisle with multiple racks; copy names cost and capacity considerations for infrastructure teams.",
+    "approved_requirements": [
+      "cost and capacity sizing guide message"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+    "cta": "Shop Now",
+    "observation": "Still says Sport Open Earbuds and shows close-up of blue open-ear earbud fit.",
+    "approved_requirements": [
+      "coastal collection open-ear earbuds still"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "asset_sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+    "cta": "Check availability",
+    "observation": "At 7s blue over-ear headphones close-up with QuietComfort Headphones (2nd Gen) label; at 1s Coastal limited-edition body.",
+    "approved_requirements": [
+      "quietcomfort coastal collection headphones creative"
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/coastal-quietcomfort-headphones-4530401040552792-1s.png",
+        "sha256": "5820a2b7acff65b188517716dc0265b50ea328aca2d521cd397e14f8f933261a",
+        "timestamp_ms": 1000
+      },
+      {
+        "path": "media-evidence/coastal-quietcomfort-headphones-4530401040552792-4s.png",
+        "sha256": "399e793c8509ce5f393047dddf3047af33c12acabc98b6106eafa49cd1e2474d",
+        "timestamp_ms": 4000
+      },
+      {
+        "path": "media-evidence/coastal-quietcomfort-headphones-4530401040552792-7s.png",
+        "sha256": "1731ccac69ab89ba1b6d09570357b31251f41e280c455f023998ee48a94ed1b3",
+        "timestamp_ms": 7000
+      }
+    ],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "",
+    "asset_sha256": null,
+    "ad_copy": "Schedule a test post\nOpen on the calendar",
+    "cta": "Schedule a test post",
+    "observation": "Text-only asset says Schedule a test post / Open on the calendar; no checklist.",
+    "approved_requirements": [
+      "calendar-first text proof with no checklist"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "",
+    "asset_sha256": null,
+    "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+    "cta": "Schedule a test post",
+    "observation": "Text-only asset says Schedule a test post / Open on the scheduled post preview / Scheduling checklist.",
+    "approved_requirements": [
+      "scheduled-post preview wording with checklist"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "ad_copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+    "cta": "Shop now",
+    "observation": "At 1s red-roof Cozy Cottage and figures; at 4s child views cottage; associated caption specifically mentions Cozy Cottage and checking delivery.",
+    "approved_requirements": [
+      "cozy cottage unboxing or gift-focused copy"
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/calico-critters-cozy-cottage-1540755104503237-1s.png",
+        "sha256": "134ef2202fdefaf705733183d24a24febebabae2459bdd35711947f727ac35aa",
+        "timestamp_ms": 1000
+      },
+      {
+        "path": "media-evidence/calico-critters-cozy-cottage-1540755104503237-4s.png",
+        "sha256": "7fadbbf9b899b78ea1d530574b4a9883413125f461f3587d56b7353b2617e257",
+        "timestamp_ms": 4000
+      },
+      {
+        "path": "media-evidence/calico-critters-cozy-cottage-1540755104503237-7s.png",
+        "sha256": "1f932f180d8405a8c69eb3b133cd7d1373152209c2b45ca57907ee6057b25c36",
+        "timestamp_ms": 7000
+      }
+    ],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "asset_sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "ad_copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+    "cta": "Shop Now",
+    "observation": "At 4s open Country Home with miniature rooms; at 7s children play around the house; associated copy names Country Home.",
+    "approved_requirements": [
+      "country home play-focused creative"
+    ],
+    "frames": [
+      {
+        "path": "media-evidence/calico-critters-country-home-1589523562945412-1s.png",
+        "sha256": "17cb73e4b95409738934d932bf7b947241585ef8fff12573c8e5f798ebc72ac0",
+        "timestamp_ms": 1000
+      },
+      {
+        "path": "media-evidence/calico-critters-country-home-1589523562945412-4s.png",
+        "sha256": "6c6795809b5dd2eb9d1eb15e43f34a727d72ca50c67ce50eccf6ad6905bc06cd",
+        "timestamp_ms": 4000
+      },
+      {
+        "path": "media-evidence/calico-critters-country-home-1589523562945412-7s.png",
+        "sha256": "7791bd3a10f4fe8f3f8d5b2ff760d5385c24fe6607435f0d38fcb527f7b8108a",
+        "timestamp_ms": 7000
+      }
+    ],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+    "cta": "Learn more",
+    "observation": "Storefront image shows address in Waluj Mahanagar, Sambhajinagar, Maharashtra 431136, while copy claims Panchvati, Nashik. No matching Nashik proof.",
+    "approved_requirements": [],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  },
+  {
+    "asset": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+    "cta": "Learn more",
+    "observation": "Red Amul storefront and address reads Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra 431401; caption explicitly names Parbhani.",
+    "approved_requirements": [
+      "parbhani participating parlour wording and storefront creative"
+    ],
+    "frames": [],
+    "provenance": "assistant inspected actual asset and exact catalog copy"
+  }
+]
