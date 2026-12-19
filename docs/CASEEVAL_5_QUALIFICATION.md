@@ -33,3 +33,10 @@ The prior three development domains reproduced 21/21 evidence-supported matches 
 ## Scope
 
 New operations include median, distinct count, weighted mean, sum of products, sum of differences and filtered aggregates with numeric comparisons. The cross-format adapter supports explicit source bindings for flat CSV, JSON arrays and SQLite tables. Media execution is restricted to PNG and PCM WAV metadata with source integrity checks. LLM fallback is advisory and budget controlled; no real provider was configured for the experiment. The system does not independently verify arbitrary natural-language interpretations, novel unbounded algorithms or image/audio semantics, and cannot guarantee universal accuracy.
+
+## Product verification
+
+- Locked frontend dependency installation completed successfully.
+- Next.js production build and separate TypeScript checking completed successfully.
+- Backend automated suite passed 13/13.
+- Fresh source-oracle qualification passed 19/19 supported obligations.
