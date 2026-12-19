@@ -1,23 +1,117 @@
-# DSIA 4.0 architecture
+# CaseEval architecture
 
-## Runtime
+CaseEval is the product shell around DSIA, a deterministic-first solution intelligence framework. It runs locally with a Next.js dashboard, Python FastAPI backend and SQLite persistence.
 
-The Next.js app uses a same-origin /api rewrite to the local FastAPI server. The backend exposes project management, dataset inspection, requirements, strategies, evidence, execution, verification, cancellation, usage and handoff endpoints. SQLite with WAL stores project records, run progress, individual outcomes, source-keyed verification cache, provider usage and discovery cache. No external database is required. The CLI uses the same service and storage.
+## Component boundaries
 
-## Intelligence
+```mermaid
+flowchart TB
+  subgraph Interface
+    UI[Next.js and TypeScript dashboard]
+    CLI[CLI]
+  end
+  subgraph Core
+    API[FastAPI transport]
+    S[Project/run orchestration]
+    I[Dataset inventory and schema profiling]
+    C[Strategy discovery and compilation]
+    M[Semantic validation]
+    X[Production rule executor]
+    R[Independent SQLite reference]
+    V[Verification and verdict]
+    H[Handoff export]
+  end
+  D[(Linked source dataset)]
+  DB[(Local SQLite)]
+  UI --> API --> S
+  CLI --> S
+  S --> I --> C --> M --> X
+  D --> I
+  D --> X
+  D --> R
+  X --> V
+  R --> V
+  V --> DB
+  S <--> DB
+  V --> H
+```
 
-The service prepares requirements and dispatches through one of two adapters. Generic CSV rule execution has a separate reference path using SQLite filtering/grouping and rational-number aggregates, with source hashes and example line references. Generic verification covers user-assigned executable requirements; it does not establish arbitrary natural-language correctness. Missing rules remain REVIEW.
+| Module | Responsibility |
+|---|---|
+| backend/dsia_product/api.py | Local HTTP endpoints and validation |
+| service.py | Project lifecycle, orchestration, progress, cache and exports |
+| datasets.py | Source inventory, hashing and evidence retrieval |
+| schema_intel.py | CSV column profiles and relationship candidates |
+| discovery.py | Compilation of supported natural-language requirements |
+| semantic.py | Checks explicit requirement obligations against compiled plans |
+| rules.py | Deterministic execution, independent SQLite reference and comparison |
+| store.py | SQLite project, result, cache and usage persistence |
+| providers.py | Optional provider suggestions and budget accounting |
+| marketing.py | Adapter to preserved domain-specific executable strategies |
+| frontend/app/page.tsx | Project and workflow dashboard |
 
-The vendor/dsia31 folder is a copied domain-specific executable foundation. Source retrieval and output generation use the existing Engine, including campaign allocation, cohort, creative and audit strategies. The independent Checker is invoked after generation. Prior checkpoint-dependent semantic qualification is unavailable to this product, so whole-request verification does not inherit old PASS outcomes. The vendor copy changes the checker constructor to close its source database connection; a source-only peer observation input with a null previous hypothesis permits its existing fresh semantic comparison. This avoids including prior proposed answers.
+## Execution lifecycle
 
-## State and execution
+```mermaid
+sequenceDiagram
+    participant D as Developer
+    participant S as Service
+    participant C as Compiler
+    participant E as Executor
+    participant R as Reference
+    participant DB as SQLite
+    D->>S: Run intelligence
+    S->>S: Inventory and fingerprint sources
+    S->>C: Requirements and schema
+    C-->>S: Supported executable plans
+    loop Each obligation
+        S->>DB: Check fingerprint-bound cache
+        alt Uncached executable plan
+            S->>E: Execute source-derived strategy
+            S->>R: Independently calculate expected values
+            R-->>S: Reference results
+            E-->>S: Generated results and provenance
+            S->>DB: Persist result and progress
+        else Unsupported or ambiguous
+            S->>DB: Persist REVIEW and blocker
+        end
+    end
+    S->>S: Verify dataset remains stable
+    S->>DB: Commit eligible cache records
+    S-->>D: Results, blockers and export
+```
 
-Runs are background threads in one backend process. Each case is persisted individually with progress. Cancellation is checked between cases. The run computes a source fingerprint before execution and rechecks after completion; only a stable source promotes pending cache entries. A restart marks unfinished jobs interrupted and a new run can reuse previously committed cache results. Concurrent same-project job submission is blocked within the service. Use a single local backend process and avoid modifying a project's source during execution. Large inspection and hashing are synchronous and can take time.
+Automatic strategy compilation selects operations through requirement wording, schema and evidence characteristics. A compiled rule declares source file, operation, grouping, predicates and any operation-specific operands, join keys or cutoff. Explicit manually configured rules can override autonomous discovery.
 
-The generic cache fingerprint binds the individual requirement, rule, dependent file bytes, implementation, verification scope and imported candidate. The marketing cache uses the full archive fingerprint because per-case cross-table dependencies are not yet fully tracked. Discovery uses a separate prompt/schema/model fingerprint and usage ledger. The provider abstraction is opt-in, budget checked and has a bounded response cap; no provider calls are made automatically during analysis or execution.
+Generation uses Python source processing. Independent references read source separately and evaluate computations through SQLite and Fraction/Decimal arithmetic. Semantic validation also checks explicit source, filters, grouping, operands and join relationships. Review remains possible where a plan cannot be safely compiled or independently verified. These checks are bounded by the supported language and reference implementations.
 
-Handoff archives contain instructions, schema, executable strategies, independent verification code, source evidence references, intermediate results and blocker records. The dataset remains local. Source repository metadata is indexed without execution. Imported CSV outputs are checked; importing and running arbitrary code is not supported. No arbitrary code from provider suggestions is executed.
+## Verification contract
 
-## Limitations
+| Verdict | Meaning |
+|---|---|
+| PASS | The supported executable result agrees with its independent reference and applicable implemented checks. |
+| REVIEW | No verified supported result, unresolved requirement, ambiguous evidence or execution exception. |
+| FAIL | Generated or imported values conflict with the independent reference or configured assertions. |
+| ANALYZED | Analysis found an applicable strategy; execution and reference checks have not run. |
 
-The first product release supports deterministic generic CSV aggregation and the existing marketing domain adapter. It does not autonomously synthesize arbitrary algorithms, verify unrestricted natural-language answers, run unknown solution repositories, resolve unseen media semantically, or infer confirmed foreign keys from matching column names alone. Generic SQLite and JSON structures can be explored but do not yet have executable generic rule adapters. Verification cache dependencies are conservative in the marketing adapter. Long provider requests cannot be cancelled mid-call. Server-side local paths require a trusted local user, and the app intentionally binds to loopback without multiuser authentication. Source-linked projects need access to their original dataset paths. The historical DSIA 3.1 evaluation is preserved separately and is not a live product metric.
+A mathematical agreement alone cannot establish unrestricted semantic validity. The independent external oracle results in the [qualification report](DSIA_4.2.1_QUALIFICATION_REPORT.md) measure semantic correctness for the supplied benchmark families.
+
+## Persistence and invalidation
+
+SQLite in WAL mode stores project metadata, individual run results, cache entries and usage. Source datasets remain linked via local paths. Generic execution cache keys bind the requirement, compiled rule, dependent source file hashes, relevant settings, implementation versions and any imported candidate. Join dependencies include both source files. Schema, semantic checker and compiler changes invalidate relevant cached computations.
+
+Runs execute in backend background threads, with per-case persistence and cooperative cancellation. Only stable source snapshots promote pending cache entries. Recovery marks interrupted jobs and subsequently reuses committed valid results. One active job per project is enforced within the single local service process.
+
+## Provider and security boundaries
+
+The deterministic workflow does not require a provider. Optional suggestions are explicit requests to a configured provider, subject to budget preflight and cached prompt/schema/model fingerprints. Returned token usage is persisted when available. Suggested strategies require translation into supported rules; arbitrary provider-generated code is not executed. API keys are supplied through environment variables.
+
+The application binds to loopback and assumes a trusted user with access to local source paths. It has no multi-tenant authentication or remote execution sandbox. Imported coding-agent CSV files are treated as candidate data and verified; imported repositories are indexed without running code.
+
+## Handoff and iteration
+
+The exported archive includes requirements, dataset inventory, source provenance, applicable executable rules, independent reference assertions, blockers, implementation files and tests. The source dataset stays local, and a coding agent needs access to it separately. Candidate CSV results can be imported and reverified against original evidence. The generic CSV format requires rule_id and values_json.
+
+## Scope
+
+The generic compiler supports the defined structured CSV operation families. The marketing adapter reuses earlier campaign-specific algorithms from vendor/dsia31. Generic JSON and SQLite execution adapters, unrestricted natural-language understanding, unseen multimedia semantics and multi-tenant server deployment are outside this qualification. The prior campaign benchmark is historical context, while the 4.2.1 report records measured cross-domain experiments.
