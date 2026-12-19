@@ -1,0 +1,280 @@
+[
+  {
+    "domain": "observatory",
+    "requirement": 1,
+    "verdict": "PASS",
+    "expected": {
+      "A": "13/4",
+      "B": "3"
+    },
+    "actual": {
+      "A": "13/4",
+      "B": "3"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "observatory",
+    "requirement": 2,
+    "verdict": "PASS",
+    "expected": {
+      "": "3"
+    },
+    "actual": {
+      "": "3"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "observatory",
+    "requirement": 3,
+    "verdict": "PASS",
+    "expected": {
+      "": "115"
+    },
+    "actual": {
+      "": "115"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "observatory",
+    "requirement": 4,
+    "verdict": "PASS",
+    "expected": {
+      "A": "17/5",
+      "B": "5"
+    },
+    "actual": {
+      "A": "17/5",
+      "B": "5"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "observatory",
+    "requirement": 5,
+    "verdict": "PASS",
+    "expected": {
+      "": "3"
+    },
+    "actual": {
+      "": "3"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "observatory",
+    "requirement": 6,
+    "verdict": "REVIEW",
+    "expected": null,
+    "actual": {},
+    "local": "REVIEW"
+  },
+  {
+    "domain": "archaeology",
+    "requirement": 1,
+    "verdict": "PASS",
+    "expected": {
+      "stone": "110",
+      "wood": "85"
+    },
+    "actual": {
+      "stone": "110",
+      "wood": "85"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "archaeology",
+    "requirement": 2,
+    "verdict": "PASS",
+    "expected": {
+      "": "3"
+    },
+    "actual": {
+      "": "3"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "archaeology",
+    "requirement": 3,
+    "verdict": "PASS",
+    "expected": {
+      "": "87/20"
+    },
+    "actual": {
+      "": "87/20"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "archaeology",
+    "requirement": 4,
+    "verdict": "PASS",
+    "expected": {
+      "": "45"
+    },
+    "actual": {
+      "": "45"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "archaeology",
+    "requirement": 5,
+    "verdict": "PASS",
+    "expected": {
+      "": "1"
+    },
+    "actual": {
+      "": "1"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "archaeology",
+    "requirement": 6,
+    "verdict": "REVIEW",
+    "expected": null,
+    "actual": {},
+    "local": "REVIEW"
+  },
+  {
+    "domain": "aquaculture",
+    "requirement": 1,
+    "verdict": "PASS",
+    "expected": {
+      "p1": "11/2",
+      "p2": "17/4"
+    },
+    "actual": {
+      "p1": "11/2",
+      "p2": "17/4"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "aquaculture",
+    "requirement": 2,
+    "verdict": "PASS",
+    "expected": {
+      "": "175"
+    },
+    "actual": {
+      "": "175"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "aquaculture",
+    "requirement": 3,
+    "verdict": "PASS",
+    "expected": {
+      "": "9/2"
+    },
+    "actual": {
+      "": "9/2"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "aquaculture",
+    "requirement": 4,
+    "verdict": "PASS",
+    "expected": {
+      "": "2"
+    },
+    "actual": {
+      "": "2"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "aquaculture",
+    "requirement": 5,
+    "verdict": "PASS",
+    "expected": {
+      "": "3"
+    },
+    "actual": {
+      "": "3"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "aquaculture",
+    "requirement": 6,
+    "verdict": "REVIEW",
+    "expected": null,
+    "actual": {},
+    "local": "REVIEW"
+  },
+  {
+    "domain": "audio_visual_archive",
+    "requirement": 1,
+    "verdict": "PASS",
+    "expected": {
+      "width": "19",
+      "height": "11"
+    },
+    "actual": {
+      "width": "19",
+      "height": "11"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "audio_visual_archive",
+    "requirement": 2,
+    "verdict": "PASS",
+    "expected": {
+      "": "3/2"
+    },
+    "actual": {
+      "": "3/2"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "audio_visual_archive",
+    "requirement": 3,
+    "verdict": "PASS",
+    "expected": {
+      "": "8000"
+    },
+    "actual": {
+      "": "8000"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "audio_visual_archive",
+    "requirement": 4,
+    "verdict": "PASS",
+    "expected": {
+      "": "2"
+    },
+    "actual": {
+      "": "2"
+    },
+    "local": "PASS"
+  },
+  {
+    "domain": "audio_visual_archive",
+    "requirement": 5,
+    "verdict": "REVIEW",
+    "expected": null,
+    "actual": {},
+    "local": "REVIEW"
+  },
+  {
+    "domain": "audio_visual_archive",
+    "requirement": 6,
+    "verdict": "REVIEW",
+    "expected": null,
+    "actual": {},
+    "local": "REVIEW"
+  }
+]

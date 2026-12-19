@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dsia-product"
-version = "4.2.1"
+version = "5.0.0"
 description = "Local-first dataset intelligence workbench"
 requires-python = ">=3.11"
 dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
@@ -14,4 +14,3 @@ dsia = "dsia_product.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["backend"]
-

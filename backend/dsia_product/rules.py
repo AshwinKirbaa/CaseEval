@@ -5,6 +5,7 @@ from contextlib import closing
 from decimal import Decimal, InvalidOperation, localcontext
 from fractions import Fraction
 from .datasets import asset,sha_file,quote,fingerprint
+from . import tabular, media
 
 OPS={"count","sum","mean","min","max","ratio","join_capacity","latest_cutoff_sum","rank_utilization","anti_join"}
 def requirements(problem):
@@ -12,6 +13,8 @@ def requirements(problem):
     return [{"id":f"R{i+1}","text":line,"fingerprint":fingerprint(line)} for i,line in enumerate(lines)] or [{"id":"R1","text":problem,"fingerprint":fingerprint(problem)}]
 
 def validate_rule(rule):
+    if rule.get("operation") in tabular.OPS:return tabular.validate(rule)
+    if rule.get("operation") in media.OPS:return rule
     allowed={"id","requirement_id","file","operation","column","numerator","denominator","overall","join_file","join_on","capacity_column","cutoff_column","cutoff","dedup_by","group_by","filters","expected"}
     if set(rule)-allowed:raise ValueError("Unknown rule fields: "+", ".join(sorted(set(rule)-allowed)))
     if not all(isinstance(rule.get(k),str) and rule[k].strip() for k in ("id","requirement_id","file","operation")):raise ValueError("Rule requires id, requirement_id, file and operation")
@@ -44,6 +47,8 @@ def required_columns(rule):
     return cols
 
 def execute(root,rule):
+    if rule.get("operation") in tabular.OPS:return tabular.execute(root,rule)
+    if rule.get("operation") in media.OPS:return media.execute(root,rule)
     validate_rule(rule);path=asset(root,rule["file"])
     if path.suffix.lower()!=".csv":raise ValueError("CSV aggregate requires CSV source")
     op=rule["operation"]
@@ -136,6 +141,8 @@ def _execute_advanced(root,rule,path):
         return {"values":results,"matched_rows":matched,"evidence":refs,"file":rule["file"],"sha256":sha_file(path)}
 
 def reference(root,rule):
+    if rule.get("operation") in tabular.OPS:return tabular.reference(root,rule)
+    if rule.get("operation") in media.OPS:return media.reference(root,rule)
     """Read source separately, filter and group in SQLite, aggregate numeric values as exact fractions."""
     op=rule["operation"]
     if op in {"ratio","join_capacity","latest_cutoff_sum","rank_utilization","anti_join"}:
@@ -222,7 +229,3 @@ def check(root,rule,generated):
     if generated!=expected:issues.append("Generated values differ from independently executed SQL reference.")
     if "expected" in rule and rule["expected"]!=expected:issues.append("User-configured expected values differ from independent reference.")
     return expected,issues
-
-
-
-

@@ -44,7 +44,9 @@ flowchart TB
 | schema_intel.py | CSV column profiles and relationship candidates |
 | discovery.py | Compilation of supported natural-language requirements |
 | semantic.py | Checks explicit requirement obligations against compiled plans |
-| rules.py | Deterministic execution, independent SQLite reference and comparison |
+| rules.py | Legacy deterministic execution and reference dispatcher |
+| tabular.py | Compositional CSV/JSON/SQLite strategies and independent SQL reference |
+| media.py | PNG/WAV measurements with independent container validation |
 | store.py | SQLite project, result, cache and usage persistence |
 | providers.py | Optional provider suggestions and budget accounting |
 | marketing.py | Adapter to preserved domain-specific executable strategies |
@@ -104,7 +106,7 @@ Runs execute in backend background threads, with per-case persistence and cooper
 
 ## Provider and security boundaries
 
-The deterministic workflow does not require a provider. Optional suggestions are explicit requests to a configured provider, subject to budget preflight and cached prompt/schema/model fingerprints. Returned token usage is persisted when available. Suggested strategies require translation into supported rules; arbitrary provider-generated code is not executed. API keys are supplied through environment variables.
+The deterministic workflow does not require a provider. Optional suggestions are explicit requests to a configured provider, subject to budget preflight and cached prompt/schema/model fingerprints. Returned token usage is persisted when available. Optional automatic discovery batches unresolved requirements only, using the same budget and cache. Suggested strategies remain advisory and require translation into supported rules; arbitrary provider-generated code is not executed. API keys are supplied through environment variables.
 
 The application binds to loopback and assumes a trusted user with access to local source paths. It has no multi-tenant authentication or remote execution sandbox. Imported coding-agent CSV files are treated as candidate data and verified; imported repositories are indexed without running code.
 
@@ -114,4 +116,4 @@ The exported archive includes requirements, dataset inventory, source provenance
 
 ## Scope
 
-The generic compiler supports the defined structured CSV operation families. The marketing adapter reuses earlier campaign-specific algorithms from vendor/dsia31. Generic JSON and SQLite execution adapters, unrestricted natural-language understanding, unseen multimedia semantics and multi-tenant server deployment are outside this qualification. The prior campaign benchmark is historical context, while the 4.2.1 report records measured cross-domain experiments.
+The generic compiler supports defined structured CSV operations and explicit source-bound compositional operations over flat JSON and SQLite tables. Cross-format compositional plans include numeric predicates, grouping, median, distinct counts, weighted means and arithmetic over paired columns. The marketing adapter reuses earlier campaign-specific algorithms from vendor/dsia31. Nested JSON, arbitrary cross-format joins, unrestricted natural-language understanding, unseen multimedia semantics and multi-tenant server deployment remain outside this qualification. PNG and PCM WAV structural measurements have independent reference checks. The prior campaign benchmark is historical context, while the 4.2.1 report records measured cross-domain experiments.

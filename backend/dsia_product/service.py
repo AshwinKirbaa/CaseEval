@@ -7,7 +7,7 @@ from .store import Store,encode,now
 from .providers import Discovery
 
 ROOT=Path(__file__).resolve().parents[2]
-DEFAULT_SETTINGS={"provider_enabled":False,"model":"","token_budget":0,"cost_budget_usd":0.0,"max_output_tokens":512,"input_price_per_million":0.0,"output_price_per_million":0.0,"marketing_scope":"whole_request"}
+DEFAULT_SETTINGS={"provider_enabled":False,"automatic_discovery":False,"model":"","token_budget":0,"cost_budget_usd":0.0,"max_output_tokens":512,"input_price_per_million":0.0,"output_price_per_million":0.0,"marketing_scope":"whole_request"}
 def project_fingerprint(project):
     return datasets.fingerprint([project["problem"],project["rules"],project["adapter"],project["settings"]["marketing_scope"]])
 
@@ -18,7 +18,7 @@ def validate_settings(settings):
         if type(result[key]) is not int or result[key]<0:raise ValueError(f"Invalid {key}")
     for key in ("cost_budget_usd","input_price_per_million","output_price_per_million"):
         if not isinstance(result[key],(float,int)) or not 0<=result[key]<1_000_000:raise ValueError(f"Invalid {key}")
-    if not isinstance(result["provider_enabled"],bool) or not isinstance(result["model"],str) or not 1<=result["max_output_tokens"]<=4096 or result["marketing_scope"] not in {"whole_request","reference_only"}:raise ValueError("Invalid provider or verification settings")
+    if not isinstance(result["automatic_discovery"],bool) or not isinstance(result["provider_enabled"],bool) or not isinstance(result["model"],str) or not 1<=result["max_output_tokens"]<=4096 or result["marketing_scope"] not in {"whole_request","reference_only"}:raise ValueError("Invalid provider or verification settings")
     return result
 class Service:
     def __init__(self,directory,provider=None,recover=False):
@@ -83,7 +83,7 @@ class Service:
     def strategies(self,ident):
         p=self.project(ident)
         if p["adapter"]=="marketing":return list(marketing.registry().values())
-        return [{"strategy_id":"csv_aggregate","version":"4.0","description":"Explicit count, sum, mean, min or max with exact filters and optional groups; independent SQL/Fraction reference.","input_contract":{"id":"unique string","requirement_id":"extracted requirement ID","file":"dataset-relative CSV","operation":"count | sum | mean | min | max","column":"required for numeric operations","group_by":"column-name array","filters":"exact string equality map","expected":"optional group/value array"},"algorithm":"backend/dsia_product/rules.py:execute","independent_verifier":"backend/dsia_product/rules.py:reference and check","scope":"Configured rule only","rules":p["rules"]}]
+        return [{"strategy_id":"compositional_tabular","version":"5.0","description":"Explicit cross-format aggregate composition, grouped numeric predicates and exact independent SQL checks.","operations":sorted(discovery.tabular.OPS),"algorithm":"backend/dsia_product/tabular.py:execute","independent_verifier":"backend/dsia_product/tabular.py:reference","scope":"Schema-bound bounded grammar"},{"strategy_id":"media_measurement","version":"5.0","description":"PNG dimensions and PCM WAV measurements.","operations":sorted(discovery.media.OPS),"algorithm":"backend/dsia_product/media.py:execute","independent_verifier":"backend/dsia_product/media.py:reference","scope":"Container metadata only"},{"strategy_id":"csv_aggregate","version":"4.0","description":"Explicit count, sum, mean, min or max with exact filters and optional groups; independent SQL/Fraction reference.","input_contract":{"id":"unique string","requirement_id":"extracted requirement ID","file":"dataset-relative CSV","operation":"count | sum | mean | min | max","column":"required for numeric operations","group_by":"column-name array","filters":"exact string equality map","expected":"optional group/value array"},"algorithm":"backend/dsia_product/rules.py:execute","independent_verifier":"backend/dsia_product/rules.py:reference and check","scope":"Configured rule only","rules":p["rules"]}]
     def import_results(self,ident,path):
         p=self.project(ident);path=Path(path).expanduser().resolve()
         if not path.is_file() or path.suffix.lower()!=".csv":raise ValueError("Import a CSV file")
@@ -130,7 +130,13 @@ class Service:
             items=list(self._prepare(p,mode,inventory));total_available=len(items)
             if limit:items=items[:limit]
             self.store.update_run(ident,total=len(items),available=total_available,phase="Resolving strategies and evidence",dataset_fingerprint=inventory["fingerprint"])
-            strategy_version=marketing.version() if p["adapter"]=="marketing" else datasets.fingerprint([__version__,*[datasets.sha_file(Path(module.__file__)) for module in (rules,discovery,discovery.schema_intel)],datasets.sha_file(Path(discovery.__file__).with_name("semantic.py"))])
+            strategy_version=marketing.version() if p["adapter"]=="marketing" else datasets.fingerprint([__version__,*[datasets.sha_file(Path(module.__file__)) for module in (rules,discovery,discovery.schema_intel,discovery.tabular,discovery.media)],datasets.sha_file(Path(discovery.__file__).with_name("semantic.py"))])
+            advisory=None
+            if p["adapter"]=="generic" and mode=="execute" and p["settings"].get("automatic_discovery") and p["settings"].get("provider_enabled"):
+                unresolved=[req["text"] for _,req,rule in items if rule is None]
+                if unresolved and not self.store.run(ident)["cancel_requested"]:
+                    try:advisory=self.discovery.run({**p,"problem":"\n".join(unresolved)},inventory)
+                    except Exception as exc:advisory={"status":"unavailable","reason":type(exc).__name__}
             cached_count=0;pending_cache=[]
             for index,(item_id,req,rule) in enumerate(items):
                 if self.store.run(ident)["cancel_requested"]:
@@ -161,12 +167,13 @@ class Service:
                             generated=rules.execute(p["dataset"],rule)
                             values=json.loads(candidate["values_json"]) if candidate is not None else generated["values"]
                             expected,issues=rules.check(p["dataset"],rule,values)
-                            result={"id":item_id,"requirement":req["text"],"strategy":"csv_aggregate","status":"FAIL" if issues else "PASS","reference_status":"FAIL" if issues else "PASS","verification_scope":"configured executable rule" if p["rules"] else "schema-bound semantic and independent numeric reference","issues":issues,"rule":rule,"output":values,"reference":expected,"evidence":generated["evidence"],"matched_rows":generated["matched_rows"],"source_fingerprint":generated["sha256"]}
+                            result={"id":item_id,"requirement":req["text"],"strategy":rule["operation"],"status":"FAIL" if issues else "PASS","reference_status":"FAIL" if issues else "PASS","verification_scope":"configured executable rule" if p["rules"] else "schema-bound semantic and independent numeric reference","issues":issues,"rule":rule,"output":values,"reference":expected,"evidence":generated["evidence"],"matched_rows":generated["matched_rows"],"source_fingerprint":generated["sha256"]}
                     except Exception as exc:
                         result={"id":item_id,"requirement":req.get("text",req.get("question")),"strategy":"unavailable","status":"REVIEW","reference_status":"REVIEW","issues":[f"{type(exc).__name__}: {exc}"],"evidence":[]}
                     result={**result,"cached":False,"dependency_fingerprint":dependency}
                     # Cache verified or deterministically resolved results, including explicit blockers.
                     if result.get("strategy")!="unavailable":pending_cache.append((key,result))
+                if rule is None and advisory is not None:result={**result,"provider_advisory":advisory}
                 self.store.save_result(ident,result)
                 self.store.update_run(ident,progress=index+1,cached=cached_count,phase=f"Processed {index+1} of {len(items)}")
             final_inventory= {rel:datasets.sha_file(path) for rel,path in datasets.files(p["dataset"],p["adapter"])}
@@ -204,4 +211,3 @@ class Service:
                 for path in (ROOT/"vendor"/"dsia31").rglob("*"):
                     if path.is_file() and "__pycache__" not in path.parts and path.suffix!=".pyc":archive.write(path,path.relative_to(ROOT).as_posix())
         return out.getvalue()
-

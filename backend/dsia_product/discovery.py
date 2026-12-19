@@ -1,7 +1,7 @@
 """Conservative schema-bound compilation of supported natural-language data operations."""
 import re
 from pathlib import Path
-from . import rules, schema_intel
+from . import rules, schema_intel, tabular, media
 from .semantic import verify_semantics
 
 class Ambiguous(ValueError):
@@ -147,10 +147,18 @@ def compile_requirement(req,schema):
 def discover_rules(problem,inventory,dataset_root=None):
     if dataset_root is None:return []
     schema=schema_intel.profile_dataset(dataset_root,inventory)
-    return [plan for req in rules.requirements(problem) if (plan:=compile_requirement(req,schema)) is not None and verify_semantics(req,plan,schema)[0]=="PASS"]
-
-
-
-
-
-
+    compiled=[]
+    for req in rules.requirements(problem):
+        plan=tabular.compile_requirement(req,inventory) or media.compile_requirement(req,inventory)
+        if plan is not None:
+            compiled.append(plan)
+            continue
+        text=req["text"].lower()
+        if re.search(r"\b[\w.-]+\.(?:json|sqlite3?|db|png|wav)\b",text):continue
+        # Never fall through to a simpler aggregate when a complex obligation was not compiled.
+        if re.search(r"\b(distinct|median|weighted|percentile|variance|standard deviation)\b|(?:>=|<=|!=|\s>\s|\s<\s)|\w+\s+\*\s+\w+|\w+\s+-\s+\w+",text):
+            continue
+        plan=compile_requirement(req,schema)
+        if plan is not None and verify_semantics(req,plan,schema)[0]=="PASS":
+            compiled.append(plan)
+    return compiled

@@ -9,7 +9,7 @@
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-3178C6?logo=typescript&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Local%20storage-003B57?logo=sqlite&logoColor=white)
-![Version](https://img.shields.io/badge/release-4.2.1-0F766E)
+![Version](https://img.shields.io/badge/release-5.0.0-0F766E)
 
 [Quick start](#quick-start) · [Architecture](#architecture) · [Evaluation](#measured-results) · [Screenshots](#product-tour) · [Limitations](#limitations)
 
@@ -30,7 +30,23 @@ Dataset-intensive coding tasks often require repeated investigation of source re
 | Coding-agent handoff | ZIP with requirements, executable rules, evidence, reference assertions and blockers |
 | Local-first operation | FastAPI, Next.js, SQLite and optional budget-controlled LLM suggestions |
 
-## Measured results
+## CaseEval 5.0
+
+The new engine supports CSV, flat JSON arrays, and read-only SQLite tables with compositional calculations, exact rational arithmetic, numeric predicates and grouping. PNG dimensions and PCM WAV duration, sample rate, and channel count have separate container verification. The optional automatic provider mode batches unresolved requirements into one budget-checked advisory request. Suggestions remain REVIEW pending a verified executable strategy.
+
+| New domain | Correct / solvable | REVIEW | False PASS |
+|---|---:|---:|---:|
+| Observatory | 5/5 | 1 | 0 |
+| Archaeology | 5/5 | 1 | 0 |
+| Aquaculture | 5/5 | 1 | 0 |
+| Audio-visual archive | 4/4 | 2 | 0 |
+| **Total** | **19/19** | **5** | **0** |
+
+The source-only first run generated all 24 obligations with zero solver provider calls. A separate oracle, written without importing production modules, checked the results after generation. The fixtures and oracle were authored within the same development effort. These results validate the tested strategy families and are not an external blind evaluation.
+
+[CaseEval 5.0 qualification and reproduction instructions](docs/CASEEVAL_5_QUALIFICATION.md)
+
+## Earlier 4.2.1 measured results
 
 The qualified 4.2.1 release was evaluated using supplied source-based independent oracles across 11 domains.
 
@@ -52,7 +68,7 @@ These are measured local results for structured CSV fixtures. They do not establ
 
 ## Product tour
 
-The dashboard supports project creation, dataset exploration, execution, verification, evidence inspection and handoff. Screenshots are captured from a real local demonstration using the included parcel logistics fixture.
+The dashboard supports project creation, dataset exploration, execution, verification, evidence inspection and handoff. Screenshots show the 4.2.1 local demonstration using the included parcel logistics fixture.
 
 ![CaseEval verification dashboard showing 9 PASS, 1 REVIEW and 0 FAIL](docs/screenshots/verification.png)
 
@@ -149,7 +165,7 @@ For a smaller example, use examples/inventory/problem.md and examples/inventory 
 | Utilization ranking | Rank ratios with deterministic tie-breaking |
 | Roster anti-join | Identify roster members without matching eligible facts |
 
-The compiler supports a bounded vocabulary and structured CSV operations. Unresolved obligations are surfaced for review. The optional marketing adapter preserves the earlier domain-specific executable foundation under vendor/dsia31.
+The compiler supports a bounded vocabulary and structured operations with CSV, JSON and SQLite source adapters. Explicit compositional requests include median, distinct counts, weighted means, sum of products or differences, and numeric filters. Unresolved obligations are surfaced for review. The optional marketing adapter preserves the earlier domain-specific executable foundation under vendor/dsia31.
 
 ## Development and testing
 
@@ -178,13 +194,12 @@ docs/                   Setup documentation and product screenshots
 
 ## Limitations
 
-- Natural-language compilation supports a constrained set of structured CSV operations and schemas.
-- JSON, SQLite and media can be inventoried; arbitrary cross-format strategy synthesis and unseen multimedia interpretation remain unsupported.
+- Natural-language compilation supports a constrained set of structured operations and schemas. Arbitrary algorithms and open-ended objectives still require a verified strategy.
+- Flat JSON and SQLite tabular calculations and PNG/WAV metadata are supported. Arbitrary cross-format joins, nested JSON, visual interpretation, speech semantics and unrestricted multimodal reasoning remain unsupported.
 - A local PASS represents the implemented semantic and reference checks. External oracles remain valuable for measuring semantic correctness.
-- Optional LLM suggestions require user configuration and review. Provider usage is tracked when actual token counts are returned.
+- Optional LLM suggestions can be requested or automatically batched for unresolved requirements, subject to user configuration and budgets. They remain advisory until independently verified. Provider usage is tracked when actual token counts are returned.
 - The application assumes a trusted local user and is not a hosted multi-tenant service.
 
 ## Author
 
 Built by [Ashwin Kirbaa](https://github.com/AshwinKirbaa) as a developer tooling and software verification project.
-
