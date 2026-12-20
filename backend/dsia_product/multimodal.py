@@ -1,10 +1,34 @@
 """Unified multimodal evidence extraction engine for CaseEval 6.0."""
 import csv
 import json
+import os
 import sqlite3
+import wave
 from contextlib import closing
 from pathlib import Path
 from .datasets import sha_file
+
+TESSERACT_DEFAULT = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+
+
+def _ocr_image(img):
+    import pytesseract
+    if os.path.exists(TESSERACT_DEFAULT):
+        pytesseract.pytesseract.tesseract_cmd = TESSERACT_DEFAULT
+    text = pytesseract.image_to_string(img)
+    data = pytesseract.image_to_data(img, output_type=pytesseract.Output.DICT)
+    boxes = []
+    for i, word in enumerate(data.get("text", [])):
+        if word.strip():
+            boxes.append({
+                "text": word.strip(),
+                "left": data["left"][i],
+                "top": data["top"][i],
+                "width": data["width"][i],
+                "height": data["height"][i],
+                "conf": data["conf"][i],
+            })
+    return text.strip(), boxes
 
 
 def extract_file(root, rel_path):
@@ -76,14 +100,24 @@ def extract_file(root, rel_path):
                 tables.append({"name": sh.name, "columns": hdr, "rows": rows})
             base.update({"kind": "xls", "tables": tables, "provenance": {"adapter": "xlrd", "location": rel_path}})
         elif ext == ".pdf":
-            import fitz
-            doc = fitz.open(str(path))
-            pages = [page.get_text("text") for page in doc]
+            import pymupdf
+            from PIL import Image
+            doc = pymupdf.open(str(path))
+            pages = []
+            ocr_used = False
+            for page in doc:
+                txt = page.get_text("text").strip()
+                if not txt:
+                    pix = page.get_pixmap(dpi=150)
+                    img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+                    txt, _ = _ocr_image(img)
+                    ocr_used = True
+                pages.append(txt)
             base.update({
                 "kind": "pdf",
                 "text": "\n".join(pages),
-                "metadata": {"pages": len(doc)},
-                "provenance": {"adapter": "pymupdf", "location": f"{rel_path}#pages=1-{len(doc)}"},
+                "metadata": {"pages": len(doc), "ocr_used": ocr_used},
+                "provenance": {"adapter": "pymupdf+tesseract" if ocr_used else "pymupdf", "location": f"{rel_path}#pages=1-{len(doc)}"},
             })
         elif ext == ".docx":
             import docx
@@ -103,20 +137,41 @@ def extract_file(root, rel_path):
             from PIL import Image
             with Image.open(path) as img:
                 meta = {"width": img.width, "height": img.height, "format": img.format, "mode": img.mode}
+                ocr_text, boxes = _ocr_image(img)
+            meta["boxes_count"] = len(boxes)
+            base.update({"kind": "image", "text": ocr_text, "metadata": meta, "provenance": {"adapter": "pillow+tesseract", "location": rel_path}})
+        elif ext == ".wav":
+            with closing(wave.open(str(path), "rb")) as wf:
+                frames = wf.getnframes()
+                rate = wf.getframerate()
+                duration = round(frames / float(rate), 3) if rate else 0.0
+                meta = {"channels": wf.getnchannels(), "sample_rate": rate, "frames": frames, "duration_sec": duration, "transcript": "unavailable (whisper not installed)"}
+            base.update({"kind": "audio", "metadata": meta, "provenance": {"adapter": "wave", "location": rel_path}})
+        elif ext in {".mp4", ".mov"}:
+            import cv2
+            from PIL import Image
+            cap = cv2.VideoCapture(str(path))
+            fps = cap.get(cv2.CAP_PROP_FPS) or 0.0
+            frame_count = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
+            duration = round(frame_count / fps, 3) if fps else 0.0
+            ok, frame = cap.read()
             ocr_text = ""
-            try:
-                import pytesseract
-                with Image.open(path) as img:
-                    ocr_text = pytesseract.image_to_string(img)
-            except Exception:
-                pass
-            base.update({"kind": "image", "text": ocr_text, "metadata": meta, "provenance": {"adapter": "pillow", "location": rel_path}})
-        elif ext in {".wav", ".mp3", ".mp4", ".mov"}:
+            if ok:
+                rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+                ocr_text, _ = _ocr_image(Image.fromarray(rgb))
+            cap.release()
             base.update({
-                "kind": "media",
+                "kind": "video",
+                "text": ocr_text,
+                "metadata": {"fps": fps, "frames": frame_count, "duration_sec": duration},
+                "provenance": {"adapter": "opencv+tesseract", "location": f"{rel_path}#t=0s"},
+            })
+        elif ext == ".mp3":
+            base.update({
+                "kind": "audio",
                 "status": "unavailable",
                 "metadata": {"extension": ext},
-                "provenance": {"adapter": "media_stub", "location": rel_path, "note": "Whisper/FFmpeg binary not configured in local environment"},
+                "provenance": {"adapter": "media_stub", "location": rel_path, "note": "ffmpeg/whisper not installed"},
             })
         else:
             base.update({"kind": "binary", "status": "unavailable"})

@@ -2,13 +2,16 @@ import json
 import sqlite3
 import tempfile
 import unittest
+import wave
 from contextlib import closing
 from pathlib import Path
 
+import cv2
 import docx
-import fitz
+import numpy as np
 import openpyxl
-from PIL import Image
+import pymupdf
+from PIL import Image, ImageDraw
 
 from dsia_product.multimodal import extract_file
 
@@ -54,8 +57,8 @@ class MultimodalExtractionTests(unittest.TestCase):
         self.assertEqual(x["status"], "extracted")
         self.assertEqual(x["tables"][0]["rows"][0]["capacity"], "50")
 
-        # 5. PDF
-        pdf = fitz.open()
+        # 5. Native PDF
+        pdf = pymupdf.open()
         page = pdf.new_page()
         page.insert_text((72, 72), "Contractual SLA: 24 hours max.")
         pdf.save(self.root / "sla.pdf")
@@ -78,14 +81,38 @@ class MultimodalExtractionTests(unittest.TestCase):
         self.assertIn("Operational Policy", dx["text"])
         self.assertEqual(dx["tables"][0]["rows"][0]["limit"], "100")
 
-        # 7. PNG
-        img = Image.new("RGB", (64, 32), color=(10, 20, 30))
-        img.save(self.root / "chart.png")
-        im = extract_file(self.root, "chart.png")
+        # 7. PNG with real Tesseract OCR
+        img = Image.new("RGB", (320, 100), color=(255, 255, 255))
+        draw = ImageDraw.Draw(img)
+        draw.text((20, 35), "INVOICE 4250", fill=(0, 0, 0))
+        img.save(self.root / "invoice.png")
+        im = extract_file(self.root, "invoice.png")
         self.assertEqual(im["status"], "extracted")
-        self.assertEqual(im["metadata"]["width"], 64)
+        self.assertEqual(im["metadata"]["width"], 320)
+        self.assertIn("4250", im["text"])
 
-        # 8. Corrupted file handling
+        # 8. WAV audio metadata
+        with closing(wave.open(str(self.root / "clip.wav"), "wb")) as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(16000)
+            wf.writeframes(b"\x00\x00" * 16000)
+        au = extract_file(self.root, "clip.wav")
+        self.assertEqual(au["status"], "extracted")
+        self.assertEqual(au["metadata"]["duration_sec"], 1.0)
+        self.assertEqual(au["metadata"]["sample_rate"], 16000)
+
+        # 9. MP4 video frame extraction
+        vw = cv2.VideoWriter(str(self.root / "vid.mp4"), cv2.VideoWriter_fourcc(*"mp4v"), 10.0, (160, 120))
+        frame = np.full((120, 160, 3), 255, dtype=np.uint8)
+        for _ in range(10):
+            vw.write(frame)
+        vw.release()
+        vd = extract_file(self.root, "vid.mp4")
+        self.assertEqual(vd["status"], "extracted")
+        self.assertEqual(vd["metadata"]["frames"], 10)
+
+        # 10. Corrupted file handling
         (self.root / "corrupt.xlsx").write_bytes(b"not-a-valid-xlsx")
         err = extract_file(self.root, "corrupt.xlsx")
         self.assertEqual(err["status"], "error")
