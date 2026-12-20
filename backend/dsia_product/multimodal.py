@@ -152,9 +152,18 @@ def extract_file(root, rel_path):
             try:
                 from faster_whisper import WhisperModel
                 model = WhisperModel("tiny.en", device="cpu", compute_type="int8")
-                segs, _ = model.transcribe(str(path), beam_size=1)
+                segs, _ = model.transcribe(str(path), beam_size=1, vad_filter=True, word_timestamps=True)
                 for seg in segs:
-                    segments_out.append({"start": round(seg.start, 2), "end": round(seg.end, 2), "text": seg.text.strip()})
+                    raw_s, raw_e = round(seg.start, 3), round(seg.end, 3)
+                    s_bound = max(0.0, min(raw_s, duration))
+                    e_bound = max(s_bound, min(raw_e, duration))
+                    segments_out.append({
+                        "start": s_bound,
+                        "end": e_bound,
+                        "raw_start": raw_s,
+                        "raw_end": raw_e,
+                        "text": seg.text.strip(),
+                    })
                 transcript_text = " ".join(s["text"] for s in segments_out).strip()
                 adapter_name = "wave+faster-whisper"
             except Exception as exc:
