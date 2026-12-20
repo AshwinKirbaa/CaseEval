@@ -2,7 +2,7 @@
 import csv,io,json,threading,time,zipfile
 from pathlib import Path
 from collections import Counter
-from . import __version__,datasets,discovery,rules,marketing
+from . import __version__,datasets,discovery,multimodal_reasoner,rules,marketing
 from .store import Store,encode,now
 from .providers import Discovery
 
@@ -25,6 +25,7 @@ class Service:
         self.store=Store(Path(directory))
         if recover:self.store.recover()
         self.discovery=Discovery(self.store,provider)
+        self._evidence_repo=multimodal_reasoner.EvidenceRepository()
         self.lock=threading.Lock()
     def project(self,ident):return self.store.project(ident)
     def create(self,name,problem="",problem_path=None,dataset=None,adapter="auto",repository=None,settings=None):
@@ -161,7 +162,12 @@ class Service:
                                 supported=bool(analysis["strategy_candidates"])
                                 result={**analysis,"strategy":"discovery","status":"ANALYZED" if supported else "REVIEW","reference_status":"NOT_RUN","issues":[] if supported else ["No supported strategy identified."]}
                             else:result=engine.execute(req,candidate,p["settings"]["marketing_scope"])
-                        elif not rule:result={"id":item_id,"requirement":req["text"],"strategy":"unsupported","status":"REVIEW","reference_status":"NOT_RUN","issues":["No executable rule assigned. Interpret the requirement and configure a supported rule or domain adapter."],"evidence":[]}
+                        elif not rule:
+                            mm=multimodal_reasoner.evaluate_cross_format(self._evidence_repo,p["dataset"],req["text"])
+                            if mm.get("status")=="PASS":
+                                result={"id":item_id,"requirement":req["text"],"strategy":mm["strategy"],"status":"PASS","reference_status":"PASS","verification_scope":"cross-format multimodal verification","issues":[],"output":[{"group":[],"value":mm["value"]}],"evidence":mm["evidence"]}
+                            else:
+                                result={"id":item_id,"requirement":req["text"],"strategy":"unsupported","status":"REVIEW","reference_status":"NOT_RUN","issues":[mm.get("reason","No executable rule assigned.")],"evidence":mm.get("evidence",[])}
                         elif mode=="analyze":result={"id":item_id,"requirement":req["text"],"strategy":"csv_aggregate","status":"ANALYZED","reference_status":"NOT_RUN","issues":[],"rule":rule,"evidence":[{"source":rule["file"],"sha256":dependency}]}
                         else:
                             generated=rules.execute(p["dataset"],rule)
