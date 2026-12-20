@@ -145,8 +145,22 @@ def extract_file(root, rel_path):
                 frames = wf.getnframes()
                 rate = wf.getframerate()
                 duration = round(frames / float(rate), 3) if rate else 0.0
-                meta = {"channels": wf.getnchannels(), "sample_rate": rate, "frames": frames, "duration_sec": duration, "transcript": "unavailable (whisper not installed)"}
-            base.update({"kind": "audio", "metadata": meta, "provenance": {"adapter": "wave", "location": rel_path}})
+                meta = {"channels": wf.getnchannels(), "sample_rate": rate, "frames": frames, "duration_sec": duration}
+            transcript_text = ""
+            segments_out = []
+            adapter_name = "wave"
+            try:
+                from faster_whisper import WhisperModel
+                model = WhisperModel("tiny.en", device="cpu", compute_type="int8")
+                segs, _ = model.transcribe(str(path), beam_size=1)
+                for seg in segs:
+                    segments_out.append({"start": round(seg.start, 2), "end": round(seg.end, 2), "text": seg.text.strip()})
+                transcript_text = " ".join(s["text"] for s in segments_out).strip()
+                adapter_name = "wave+faster-whisper"
+            except Exception as exc:
+                meta["transcript_error"] = f"{type(exc).__name__}: {exc}"
+            meta["segments"] = segments_out
+            base.update({"kind": "audio", "text": transcript_text, "metadata": meta, "provenance": {"adapter": adapter_name, "location": rel_path}})
         elif ext in {".mp4", ".mov"}:
             import cv2
             from PIL import Image
