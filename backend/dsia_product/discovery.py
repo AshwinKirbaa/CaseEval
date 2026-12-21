@@ -93,7 +93,7 @@ def block_reason(text):
 
 def compile_requirement(req,schema):
     text=req["text"].lower();tables=schema["tables"]
-    if not tables or block_reason(text) or any(k in text for k in ("threshold", "exceeding", "authorized payment")):return None
+    if not tables or block_reason(text) or any(k in text for k in ("threshold", "exceeding", "authorized payment", "shortest path", "minimum distance path", "spanning tree", "knapsack", "within budget", "non-overlapping", "z-score", "outlier", "anomalies", "deduplicate", "unique entities")):return None
     base={"id":"auto-"+req["id"].lower(),"requirement_id":req["id"]}
     try:
         cutoff=re.search(r"\d{4}-\d{2}-\d{2}t\d{2}:\d{2}:\d{2}",text)

@@ -2,7 +2,7 @@
 import csv,io,json,threading,time,zipfile
 from pathlib import Path
 from collections import Counter
-from . import __version__,datasets,discovery,multimodal_reasoner,rules,marketing
+from . import __version__,algorithm_discovery,datasets,discovery,multimodal_reasoner,rules,marketing
 from .store import Store,encode,now
 from .providers import Discovery
 
@@ -26,6 +26,7 @@ class Service:
         if recover:self.store.recover()
         self.discovery=Discovery(self.store,provider)
         self._evidence_repo=multimodal_reasoner.EvidenceRepository()
+        self._strategy_repo=algorithm_discovery.StrategyRepository(Path(directory)/"strategy_repo.db")
         self.lock=threading.Lock()
     def project(self,ident):return self.store.project(ident)
     def create(self,name,problem="",problem_path=None,dataset=None,adapter="auto",repository=None,settings=None):
@@ -167,7 +168,21 @@ class Service:
                             if mm.get("status")=="PASS":
                                 result={"id":item_id,"requirement":req["text"],"strategy":mm["strategy"],"status":"PASS","reference_status":"PASS","verification_scope":"cross-format multimodal verification","issues":[],"output":[{"group":[],"value":mm["value"]}],"evidence":mm["evidence"]}
                             else:
-                                result={"id":item_id,"requirement":req["text"],"strategy":"unsupported","status":"REVIEW","reference_status":"NOT_RUN","issues":[mm.get("reason","No executable rule assigned.")],"evidence":mm.get("evidence",[])}
+                                recs=self._evidence_repo.ingest_directory(p["dataset"])
+                                tbls={f"{r['path']}::{t['name']}":t for r in recs if r["status"]=="extracted" for t in r.get("tables",[])}
+                                spec,decomp=algorithm_discovery.discover_algorithm(req["text"],tbls)
+                                if spec is not None:
+                                    pkey=algorithm_discovery._norm_key(req["text"]);ssig=inventory["fingerprint"]
+                                    cached_spec=self._strategy_repo.lookup(pkey,ssig)
+                                    if cached_spec is None:self._strategy_repo.save(pkey,ssig,spec)
+                                    else:spec=cached_spec
+                                    av=algorithm_discovery.execute_and_verify(spec,tbls)
+                                    if av.get("status")=="PASS":
+                                        result={"id":item_id,"requirement":req["text"],"strategy":spec["algorithm_id"],"status":"PASS","reference_status":"PASS","verification_scope":av.get("verification_type","independent"),"issues":[],"output":[{"group":[],"value":av["value"]}],"algorithm_spec":spec,"decomposition":decomp,"evidence":[{"source":spec["params"]["table"]}]}
+                                    else:
+                                        result={"id":item_id,"requirement":req["text"],"strategy":spec["algorithm_id"],"status":av.get("status","REVIEW"),"reference_status":"NOT_RUN","issues":[av.get("reason","Verification failed.")],"algorithm_spec":spec,"decomposition":decomp,"evidence":[]}
+                                else:
+                                    result={"id":item_id,"requirement":req["text"],"strategy":"unsupported","status":"REVIEW","reference_status":"NOT_RUN","issues":[mm.get("reason","No executable rule assigned.")],"decomposition":decomp,"evidence":mm.get("evidence",[])}
                         elif mode=="analyze":result={"id":item_id,"requirement":req["text"],"strategy":"csv_aggregate","status":"ANALYZED","reference_status":"NOT_RUN","issues":[],"rule":rule,"evidence":[{"source":rule["file"],"sha256":dependency}]}
                         else:
                             generated=rules.execute(p["dataset"],rule)

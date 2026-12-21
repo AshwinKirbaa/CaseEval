@@ -89,6 +89,8 @@ def create_app(directory=None,provider=None):
     def discover(project:str):return service.discover(project)
     @app.get("/api/projects/{project}/handoff/{run}")
     def handoff(project:str,run:str):return Response(service.export(project,run),media_type="application/zip",headers={"Content-Disposition":"attachment; filename=dsia-handoff.zip"})
+    @app.get("/api/strategies/repository")
+    def strategy_repository():return {"strategies":service._strategy_repo.list_all(),"hits":service._strategy_repo.hits,"misses":service._strategy_repo.misses}
     return app
 
 app=create_app()
